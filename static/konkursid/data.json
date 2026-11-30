@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-23",
- "candidates": 173,
- "count": 31,
+ "updated": "2026-11-30",
+ "candidates": 161,
+ "count": 24,
  "items": [
   {
    "id": "culture-moves-europe-2026-11",
@@ -17,290 +17,6 @@
    "added": "2026-10-29",
    "source": "käsitsi",
    "check": false
-  },
-  {
-   "id": "stockholm-fringe-festival-2027-outdoor-performances-sweden-f4719a",
-   "title": "Stockholm Fringe Festival 2027 Outdoor Performances (Sweden)",
-   "org": "stockholmfringe.com",
-   "source": "On the Move",
-   "type": "Näitus",
-   "region": "Põhjamaad ja Baltikum",
-   "deadline": "2026-11-30",
-   "summary": "Stockholm Fringe is looking for artists, companies and collectives with innovative work for two outdoor stages in Stockholm during the opening weeks of Stockholm Fringe Festival, August–September 2027. All proposed work must be suitable for public audiences of all ages.",
-   "amount": "Fee 2,000 EUR per performance.; Fee 900 EUR per performance.; Performance fee: €2,000",
-   "url": "https://stockholmfringe.com/fringe-x-outdoor",
-   "infoUrl": "https://on-the-move.org/news/stockholm-fringe-festival-2027-outdoor-performances-sweden",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 6,
-   "reasons": [
-    "sõit",
-    "avatud rahvusvaheliselt / Eestile",
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "turba-festival-2027-call-south-american-performing-artists-a-1380e4",
-   "title": "TURBA Festival: 2027 Call for South American Performing Artists (Argentina)",
-   "org": "TURBA Festival",
-   "source": "On the Move",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-11-30",
-   "summary": "The International Performing Arts Festival of Ushuaia TURBA invites applications from artists from South American countries (excluding Argentina) working in the field of movement arts – dance, performance and related practices – for its third edition, taking place from 15 to 25 April 2027 in Ushuaia, Tierra del Fuego, Argentina.",
-   "amount": "Kaetud: kunstnikutasu",
-   "url": "https://drive.google.com/file/d/1GEdeo90JWdh_Km9z_aVGIsKofxoIhJOu/view",
-   "infoUrl": "https://on-the-move.org/news/turba-festival-2027-call-south-american-performing-artists-argentina",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 4,
-   "reasons": [
-    "kunstnikutasu",
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "sharjah-art-foundation-collection-research-fellowship-2027-2-96482a",
-   "title": "Sharjah Art Foundation: Collection Research Fellowship 2027–2029 (UAE, Remote)",
-   "org": "Sharjah Art Foundation",
-   "source": "On the Move",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-11-30",
-   "summary": "Sharjah Art Foundation is accepting applications for the Sharjah Art Foundation Collection Research Fellowship, a two-year programme (March 2027–March 2029) supporting sustained research into the Foundation’s collection and archives.",
-   "amount": "Kaetud: kunstnikutasu, sõit",
-   "url": "https://www.sharjahart.org/en/open-calls/details/sharjah-art-foundation-announces-open-call-for-collection-research-fellowship",
-   "infoUrl": "https://on-the-move.org/news/sharjah-art-foundation-collection-research-fellowship-2027-2029-uae-remote",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 8,
-   "reasons": [
-    "kunstnikutasu",
-    "sõit",
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "les-rencontres-darles-curatorial-research-grant-2027-2bc006",
-   "title": "Grant: Les Rencontres d’Arles Curatorial Research Grant 2027",
-   "org": "rencontres-arles.com",
-   "source": "ArtRabbit",
-   "type": "Toetus",
-   "region": "Euroopa",
-   "deadline": "2026-11-30",
-   "summary": "A curatorial research grant supporting an original exhibition project related to photography and the image. The selected project begins with a six-month research phase and may progress to production and presentation with Les Rencontres d’Arles.",
-   "amount": "Up to €20,000, comprising a €5,000 curator’s fee and, subject to approval after the research phase, a €15,000 exhibition production budget.; → Le budget de 15 000 euros…",
-   "url": "https://www.rencontres-arles.com/fr/bourse-de-recherche-curatoriale-2027",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/november/les-rencontres-darles-curatorial-research-grant-2027",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 6,
-   "reasons": [
-    "tootmiseelarve",
-    "meedium sobib"
-   ],
-   "added": "2026-11-04"
-  },
-  {
-   "id": "artells-media-awards-610ae6",
-   "title": "Artells Media Awards",
-   "org": "artellsmedia.com",
-   "source": "ArtRabbit",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-11-30",
-   "summary": "Upload up to 2 works per round to a creator profile at artellsmedia.com; the community rates the work blind on a 5-star scale, and an editor's star counts five times. The top three get a magazine cover in print (Artells, Artego, or Figgi, Quadro and Marika).",
-   "amount": "",
-   "url": "https://artellsmedia.com/awards",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/november/artells-media-awards",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "osalustasu puudub",
-    "meedium sobib"
-   ],
-   "added": "2026-11-04"
-  },
-  {
-   "id": "miniatures-af3148",
-   "title": "Miniatures",
-   "org": "secondactgallery.co.uk",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-11-30",
-   "summary": "The Second Act / Uncultured Creatives is inviting applications from artists with a meaningful connection to Blackburn with Darwen for a micro commission exploring the theme of Miniatures. The commission is offered through the Creative Alliance scheme for the Place Based Partnership, with funded by Arts Council England.",
-   "amount": "Each will receive a fee of £1,000 to develop a new body of work in dialogue with the curator and the other commissioned artist.; ARTIST FEE: £1,000 per artist; Each will…",
-   "url": "https://www.secondactgallery.co.uk/copy-of-about",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/november/miniatures",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 6,
-   "reasons": [
-    "kunstnikutasu",
-    "meedium sobib"
-   ],
-   "added": "2026-11-16"
-  },
-  {
-   "id": "be-open-regional-art-east-asia-2026-09ec01",
-   "title": "BE OPEN Regional Art East Asia 2026",
-   "org": "art.beopenfuture.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-11-30",
-   "summary": "BE OPEN Foundation invites emerging artists from East Asia to participate in BE OPEN Regional Art East Asia 2026. The programme showcases art reflecting regional, cultural and ethnic identities through the BE OPEN Art online gallery.",
-   "amount": "€500 Artist of the Region award, presented to the overall regional winner following the final selection.; €300 Founder’s Favourite award, presented to an artist selected…",
-   "url": "https://art.beopenfuture.com/regional-art/",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/november/be-open-regional-art-east-asia-2026",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-16"
-  },
-  {
-   "id": "2-minutes-for-peace-international-open-call-for-short-videos-ecffe8",
-   "title": "2 Minutes for Peace – International Open Call for Short Videos",
-   "org": "storytellersforpeace.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-12-01",
-   "summary": "2 Minutes for Peace is an international open call inviting people worldwide to share a short video expressing what peace means to them. Through storytelling, images, words, music, or everyday moments, create a video of up to two minutes reflecting on peace, dialogue, coexistence, solidarity, and hope.",
-   "amount": "",
-   "url": "https://www.storytellersforpeace.com/2-minutes-for-peace",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/2-minutes-for-peace-international-open-call-for-short-videos",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-04"
-  },
-  {
-   "id": "zmina-resilience-co-creation-funding-international-cooperati-006c1e",
-   "title": "ZMINA: Resilience Co-creation Funding of International Cooperation Projects Call #2 Ukraine–Creative Europe Countries",
-   "org": "ZMINA",
-   "source": "On the Move",
-   "type": "Toetus",
-   "region": "Euroopa",
-   "deadline": "2026-12-04",
-   "summary": "The IZOLYATSIA Foundation (UA) and Malý Berlín (SK), together with Trans Europe Halles (SE), have announced the second call for proposals for the co-creation funding of international cooperation projects.",
-   "amount": "Amounts per grant are up to 25,000 EUR, covering up to 90% of project costs.; Eligible costs include travel (65–350 EUR, related to organisational, rehearsal, artistic,…",
-   "url": "https://platform.izolyatsia.org/en/contest/zmina-resilience-cocreation-two",
-   "infoUrl": "https://on-the-move.org/news/zmina-resilience-co-creation-funding-international-cooperation-projects-call-2-ukraine",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 4,
-   "reasons": [
-    "kunstnikutasu",
-    "avatud rahvusvaheliselt / Eestile"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "whitney-museum-of-american-art-curatorial-research-associate-c4d1c5",
-   "title": "Whitney Museum of American Art: Curatorial Research Associate",
-   "org": "jobs.whitney.org",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-12-05",
-   "summary": "The Whitney Museum of American Art seeks a part-time Curatorial Research Associate to support a publication accompanying a mid-career survey of a living artist. Responsibilities include archival and secondary research, image permissions, bibliography preparation, checklist management and coordination with partner institutions.",
-   "amount": "",
-   "url": "https://jobs.whitney.org/apply/844uHexOTW/Curatorial-Research-Associate",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/whitney-museum-of-american-art-curatorial-research-associate",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-16"
-  },
-  {
-   "id": "asymmetry-2027-curatorial-fellowship-sculpturecenter-usa-e6ae7d",
-   "title": "Asymmetry: 2027 Curatorial Fellowship at the SculptureCenter (USA)",
-   "org": "Asymmetry",
-   "source": "On the Move",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-12-06",
-   "summary": "Asymmetry is calling for applications for their 2027 Asymmetry Curatorial Fellowship at SculptureCenter, New York, from 9 August 2027 – 9 August 2029.",
-   "amount": "",
-   "url": "https://www.asymmetryart.org/fellowships/open-calls/2027-asymmetry-curatorial-fellowship-sculpturecenter-new-york",
-   "infoUrl": "https://on-the-move.org/news/asymmetry-2027-curatorial-fellowship-sculpturecenter-usa",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "material-works-art-award-2o26-fce9ad",
-   "title": "MATERIAL WORKS ART AWARD 2026",
-   "org": "materialworksart.com",
-   "source": "ArtRabbit",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-12-06",
-   "summary": "The Material Works Art Award supports artists through a one-time $2500.00 award in exchange for an original artwork that will join our growing contemporary art collection. This award recognizes artistic excellence and aims to promote career advancement through increasing visibility and exposure.",
-   "amount": "The Material Works Art Award supports artists through a one-time $2500.00 award in exchange for an original artwork that will join our growing contemporary art…",
-   "url": "https://materialworksart.com/main",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/material-works-art-award-2o26",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 5,
-   "reasons": [
-    "transport",
-    "meedium sobib"
-   ],
-   "added": "2026-11-04"
-  },
-  {
-   "id": "tuwaiq-sculpture-2027-open-call-for-artists-337e7d",
-   "title": "Tuwaiq Sculpture 2027 | Open Call for Artists",
-   "org": "riyadhart.rcrc.gov.sa",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-12-06",
-   "summary": "Riyadh Art invites artists from Saudi Arabia and around the world to apply for Tuwaiq Sculpture 2027, taking place in Riyadh in January 2027 under the curatorial theme Where Roots Run Deep. The eighth edition will bring together 20 artists to create large-scale sculptures during a live, three-week symposium, followed by an exhibition.",
-   "amount": "Kaetud: kunstnikutasu",
-   "url": "https://riyadhart.rcrc.gov.sa/en/opencall/tuwaiq-sculpture-2027-open-call/?utm_source=artrabbit&utm_medium=listing&utm_campaign=ts27",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/tuwaiq-sculpture-2027-open-call-for-artists",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 5,
-   "reasons": [
-    "kunstnikutasu",
-    "meedium sobib"
-   ],
-   "added": "2026-11-16"
   },
   {
    "id": "archaive-residency-ai-and-cultural-memory-2027-germany-italy-ddee99",
@@ -325,6 +41,28 @@
     "meedium sobib"
    ],
    "added": "2026-11-23"
+  },
+  {
+   "id": "zmina-resilience-international-showcasing-co-creation-projec-5b65ba",
+   "title": "ZMINA: Resilience International Showcasing of Co-creation Projects Ukraine–Creative Europe Countries",
+   "org": "ZMINA",
+   "source": "On the Move",
+   "type": "Toetus",
+   "region": "Euroopa",
+   "deadline": "2026-12-14",
+   "summary": "IZOLYATSIA Foundation (UA) and Malý Berlín (SK) together with Trans Europe Halles (SE) announces the rolling open call for cultural and arts organisations within the ZMINA: Resilience project, strand ‘Support for international showcasing of co-creation projects’.",
+   "amount": "Grant amount: up to 50,000 EUR, covering up to 90% of total project costs (which can include travel costs); Grant amount: up to 50,000 €, covering up to 90% of total…",
+   "url": "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-1",
+   "infoUrl": "https://on-the-move.org/news/zmina-resilience-international-showcasing-co-creation-projects-ukraine-creative-europe",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "sõit",
+    "avatud rahvusvaheliselt / Eestile"
+   ],
+   "added": "2026-11-30"
   },
   {
    "id": "interim-creative-director-5757b2",
@@ -370,7 +108,7 @@
   },
   {
    "id": "european-media-art-festival-emaf-2027-international-open-cal-ebb279",
-   "title": "i Light Singapore 2027: International Open Call",
+   "title": "European Media Art Festival – EMAF 40",
    "org": "emaf.filmchief.com",
    "source": "ArtRabbit",
    "type": "Näitus",
@@ -411,6 +149,27 @@
    "added": "2026-11-23"
   },
   {
+   "id": "pennsylvania-academy-of-the-fine-arts-pafa-chief-curator-198480",
+   "title": "Pennsylvania Academy of the Fine Arts (PAFA): Chief Curator",
+   "org": "judithpineiroconsulting.com",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Maailm",
+   "deadline": "2026-12-28",
+   "summary": "The Pennsylvania Academy of the Fine Arts seeks an experienced Chief Curator to lead its curatorial team and shape its artistic programme across historical, modern and contemporary American art. The role combines curatorial leadership, collection stewardship, exhibition development, staff management and fundraising.",
+   "amount": "",
+   "url": "https://www.judithpineiroconsulting.com/pafa-chief-curator",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/pennsylvania-academy-of-the-fine-arts-pafa-chief-curator",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-11-30"
+  },
+  {
    "id": "g-a-mamidakis-foundation-art-prize-2027-e07b8f",
    "title": "G. & A. Mamidakis Foundation Art Prize 2027",
    "org": "gnamamidakisfoundation.org",
@@ -445,6 +204,27 @@
    "added": "2026-11-02",
    "source": "käsitsi",
    "check": false
+  },
+  {
+   "id": "george-town-festival-2027-international-open-call-malaysia-0da791",
+   "title": "George Town Festival: 2027 International Open Call (Malaysia)",
+   "org": "George Town Festival",
+   "source": "On the Move",
+   "type": "Näitus",
+   "region": "Maailm",
+   "deadline": "2026-12-31",
+   "summary": "The George Town Festival (GTF) invites artists, creative practitioners and groups from Malaysia and around the world to share their ideas and propose programmes for GTF 2027, scheduled to take place in Penang, Malaysia from 6 to 15 August 2027.",
+   "amount": "",
+   "url": "https://gtwhi.com.my/george-town-festival/",
+   "infoUrl": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-11-30"
   },
   {
    "id": "pollock-krasner-foundation-artist-grants-cb3f55",
@@ -487,6 +267,28 @@
     "meedium sobib"
    ],
    "added": "2026-11-04"
+  },
+  {
+   "id": "ren-air-artist-in-residence-program-f5b1e3",
+   "title": "ren AiR - Artist in Residence Program",
+   "org": "ren.global",
+   "source": "ArtRabbit",
+   "type": "Residentuur",
+   "region": "Maailm",
+   "deadline": "2026-12-31",
+   "summary": "Applications to ren artist-in-residence (AiR) program are now open. $5,000 to make the work you’ve been waiting to make, and document your process in a “digital residency” on ren.",
+   "amount": "Four categories and four $5k grand prize winners.; One Grand Prize winner per category, selected by a jury of established artists, curators and educators, will receive…",
+   "url": "https://www.ren.global/air",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/ren-air--artist-in-residence-program",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "kestus teadmata",
+    "meedium sobib"
+   ],
+   "added": "2026-11-30"
   },
   {
    "id": "public-art-commission-220-blackfriars-road-687ff8",
@@ -549,6 +351,27 @@
    "check": false
   },
   {
+   "id": "international-symposium-of-sculptors-forma-viva-2027-653bf1",
+   "title": "International Symposium of Sculptors Forma viva 2027",
+   "org": "galerija-bj.si",
+   "source": "ArtRabbit",
+   "type": "Toetus",
+   "region": "Euroopa",
+   "deadline": "2027-01-11",
+   "summary": "Open call for artists to apply to take part at and create an original art work for International Symposium of Sculptors Forma viva taking place in July 2027 at the working site in Kostanjevica na Krki, Slovenia. What you get: The selected artists receive a fee and their works are placed in the sculpture park Forma viva.",
+   "amount": "",
+   "url": "https://www.galerija-bj.si/en/dogodki/javni-natecaj-za-mednarodni-simpozij-kiparjev-forma-viva-202/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/international-symposium-of-sculptors-forma-viva-2027",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-11-30"
+  },
+  {
    "id": "open-call-12th-international-art-prize-druck-german-pressure-11d50f",
    "title": "Open call: 12th International Art Prize “Druck” (German for pressure), deadline January 31, 2027",
    "org": "EKL",
@@ -568,6 +391,28 @@
     "meedium sobib"
    ],
    "added": "2026-11-16"
+  },
+  {
+   "id": "jewish-contemporary-art-prize-761243",
+   "title": "Jewish Contemporary Art Prize",
+   "org": "jewishculturemonth.org.uk",
+   "source": "ArtRabbit",
+   "type": "Toetus",
+   "region": "Euroopa",
+   "deadline": "2027-01-31",
+   "summary": "A new £15,000 award for contemporary art inspired by Jewish culture and tradition. The prize aims to explore the relationship between contemporary practice and Jewish tradition as part of a wider conversation about Jewish culture in the UK in the twenty-first century.",
+   "amount": "A new £15,000 award for contemporary art inspired by Jewish culture and tradition.; The award is £15,000 and the winner will contribute to Jewish Culture Month 2027…",
+   "url": "https://jewishculturemonth.org.uk/jewish-contemporary-art-prize-application/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/jewish-contemporary-art-prize",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 6,
+   "reasons": [
+    "tootmiseelarve",
+    "meedium sobib"
+   ],
+   "added": "2026-11-30"
   },
   {
    "id": "202627-spector-craft-prize-for-emerging-artists-009ead",
