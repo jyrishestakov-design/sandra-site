@@ -12,4 +12,16 @@ gallery:
 
 TRADITSIOONILISED VÄÄRTUSED
 2023
-Objekt kuldses raamis
+Silikoon, sametkangas, värvitud kipsraam
+Erakogus
+
+Eksponeeritud: Sandra Jõgeva isikunäitus Haki galeriis Tartus, 2023; Sandra Jõgeva Vaimu tn 1 projektiruumi avanäitus, Tallinn, 2023.
+
+Teos on sarja kolmas versioon.
+
+**1. versioon:** „Feministlik identiteedikriis I“, 2010. Lateks, naelad; performance'i käigus lisandusid kirurgiline nõel ja niit. Eksponeeritud Sandra Jõgeva isikunäitusel „Meeleparandus“ Draakoni galeriis, 2010. Hävinud.
+[Teos Kaasaegse Kunsti Eesti Keskuse veebiarhiivis](https://vana.cca.ee/webarchive/jogeva/pildid/2010/fem_identity_04.htm)
+
+**2. versioon:** „Feministlik identiteedikriis II“, 2018. Silikoon, sametkangas, värvitud puitraam. Eksponeeritud XIII Balti triennaalil „Unusta tont“ (kuraator Vincent Honoré), Kim? Contemporary Art Centre, Riia. Postimehe kogus.
+
+**3. versioon:** „Traditsioonilised väärtused“, 2023.
