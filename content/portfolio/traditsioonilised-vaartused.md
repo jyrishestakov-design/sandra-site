@@ -14,6 +14,14 @@ gallery:
     image: /images/feministlik-identiteedikriis-ii-2018.jpg
     caption: "„Feministlik identiteedikriis II“, 2018. XIII Balti triennaal, Kim? Contemporary Art Centre, Riia. Foto: Kent Märjamaa"
     caption_en: "Feminist Identity Crisis II, 2018. 13th Baltic Triennial, Kim? Contemporary Art Centre, Riga. Photo: Kent Märjamaa"
+  - type: image
+    image: /images/feministlik-identiteedikriis-i-2010.jpg
+    caption: "„Feministlik identiteedikriis I“, 2010. Lateks. Näitus „Meeleparandus“, Draakoni galerii"
+    caption_en: "Feminist Identity Crisis I, 2010. Latex. Exhibition Penitence, Draakon Gallery"
+  - type: image
+    image: /images/feministlik-identiteedikriis-i-2010-vestlus.jpg
+    caption: "„Feministlik identiteedikriis I“, vestlus kunstnikuga: Sandra Jõgeva ja Rebeka Põldsam, Draakoni galerii, 2010"
+    caption_en: "Feminist Identity Crisis I, artist talk: Sandra Jõgeva and Rebeka Põldsam, Draakon Gallery, 2010"
 ---
 
 TRADITSIOONILISED VÄÄRTUSED
