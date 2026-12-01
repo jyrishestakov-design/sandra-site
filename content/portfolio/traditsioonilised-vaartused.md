@@ -8,6 +8,12 @@ cover: /images/traditsioonilised-vaartused-2023.jpg
 gallery:
   - type: image
     image: /images/traditsioonilised-vaartused-2023.jpg
+    caption: "„Traditsioonilised väärtused“, 2023"
+    caption_en: "Traditional Values, 2023"
+  - type: image
+    image: /images/feministlik-identiteedikriis-ii-2018.jpg
+    caption: "„Feministlik identiteedikriis II“, 2018. XIII Balti triennaal, Kim? Contemporary Art Centre, Riia. Foto: Kent Märjamaa"
+    caption_en: "Feminist Identity Crisis II, 2018. 13th Baltic Triennial, Kim? Contemporary Art Centre, Riga. Photo: Kent Märjamaa"
 ---
 
 TRADITSIOONILISED VÄÄRTUSED
