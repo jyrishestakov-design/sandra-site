@@ -9,6 +9,7 @@
   {{- $dim := $h.hero_overlay | default 0.3 }}
   {{- $fade := $h.hero_fade | default 1.2 }}
   <div class="hero" style="--hero-h: {{ $height }}; --hero-dim: {{ $dim }}; --hero-fade: {{ $fade }}s;" data-fade="{{ $fade }}">
+    <canvas class="hero-stars" aria-hidden="true"></canvas>
     <div class="hero-media" aria-hidden="true">
       {{- range $i, $v := $vids }}
       {{- $src := $v.video }}{{ if and (eq site.Language.Lang "en") $v.video_en }}{{ $src = $v.video_en }}{{ end }}
@@ -16,6 +17,9 @@
       <video class="hero-video{{ if eq $i 0 }} is-active{{ end }}" muted playsinline
         {{- with $v.link }} data-link="{{ if eq site.Language.Lang "en" }}/en{{ end }}{{ . }}" data-link-text="{{ $lt }}"{{ end }}
         {{- if $v.hide_title }} data-hide-title{{ end }}
+        {{- $ot := $v.order_text }}{{ if and (eq site.Language.Lang "en") $v.order_text_en }}{{ $ot = $v.order_text_en }}{{ end }}
+        {{- with $v.order_link }} data-order="{{ . }}" data-order-text="{{ $ot }}"{{ end }}
+        {{- if $v.stars }} data-stars{{ end }}
         preload="{{ if eq $i 0 }}auto{{ else }}metadata{{ end }}"
         {{- with $v.poster }} poster="{{ . }}"{{ end }}
         {{- with $v.position }} style="object-position: {{ . | safeCSS }}"{{ end }}
@@ -29,7 +33,10 @@
       {{- with $s.tagline | default "Artist · Writer · Curator" }}
       <p class="tagline">{{ . }}</p>
       {{- end }}
-      <a class="hero-cta" href="#" hidden></a>
+      <div class="hero-actions">
+        <a class="hero-order" href="#" hidden></a>
+        <a class="hero-cta" href="#" hidden></a>
+      </div>
     </div>
     <button class="hero-toggle" type="button" aria-label="{{ if eq site.Language.Lang "en" }}Pause video{{ else }}Peata video{{ end }}" aria-pressed="false"><span class="hero-toggle-icon"></span></button>
   </div>

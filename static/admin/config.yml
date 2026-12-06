@@ -86,6 +86,10 @@ collections:
               - { label: "Nupu tekst", name: link_text, widget: string, required: false }
               - { label: "Nupu tekst inglise keeles", name: link_text_en, widget: string, required: false }
               - { label: "Peida nimi selle video ajal", name: hide_title, widget: boolean, required: false, default: false, hint: "Kasulik, kui videol endal on tekst." }
+              - { label: "Tellimisnupu link (valikuline)", name: order_link, widget: string, required: false, hint: "Nt mailto:sandrajogeva@gmail.com?subject=Tellimus - kuldne nupp selle video ajal." }
+              - { label: "Tellimisnupu tekst", name: order_text, widget: string, required: false }
+              - { label: "Tellimisnupu tekst inglise keeles", name: order_text_en, widget: string, required: false }
+              - { label: "Tähesadu selle video ajal", name: stars, widget: boolean, required: false, default: false }
           - { label: "Kõrgus (% ekraani kõrgusest)", name: hero_height, widget: number, value_type: int, min: 40, max: 100, default: 72 }
           - { label: "Tumendus (0 = puudub, 0.6 = tume)", name: hero_overlay, widget: number, value_type: float, min: 0, max: 0.8, step: 0.05, default: 0.3, hint: "Tumendab videot, et valge nimi oleks loetav." }
           - { label: "Üleminek videote vahel (sekundites)", name: hero_fade, widget: number, value_type: float, min: 0, max: 4, step: 0.1, default: 1.2 }
