@@ -16,9 +16,11 @@ hero_videos:
     video: /images/hero-jogeva.mp4
     poster: /images/hero-jogeva.webp
     position: center bottom
+    hidden: true
   - title: Ülekäigurada
     video: /images/hero-ylekaik.mp4
     poster: /images/hero-ylekaik.webp
+    hidden: true
 hero_height: 72
 hero_overlay: 0.3
 hero_fade: 1.2

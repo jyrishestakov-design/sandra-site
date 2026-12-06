@@ -78,6 +78,7 @@ collections:
             hint: "Lohistades saab järjekorda muuta. Videod mängivad selles järjekorras ja kordavad lõputult. Heli ei mängita."
             fields:
               - { label: "Nimi (enda jaoks)", name: title, widget: string, required: false }
+              - { label: "Peida ajutiselt", name: hidden, widget: boolean, required: false, default: false, hint: "Video jääb nimekirja alles, aga avalehel seda ei näidata." }
               - { label: "Videofail (MP4)", name: video, widget: file, accept: "video/mp4", hint: "MP4 (H.264), soovitavalt lühike (5-20 s), laius 1600-1920 px ja alla 10 MB - mida väiksem fail, seda kiiremini avaleht avaneb. Heli eemaldatakse/ei mängita." }
               - { label: "Eelvaatepilt (poster)", name: poster, widget: image, required: false, hint: "Näidatakse enne video laadimist ja siis, kui külastaja on arvutis animatsioonid välja lülitanud. Soovitavalt video esimene kaader." }
               - { label: "Fookuspunkt", name: position, widget: string, required: false, hint: "Milline osa videost jääb kitsal ekraanil (telefonis) nähtavale. Nt center (vaikimisi), left, right, 30% 50%." }

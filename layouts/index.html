@@ -2,7 +2,7 @@
 {{- $s := hugo.Data.settings | default dict }}
 {{- $h := hugo.Data.home | default dict }}
 {{- $vids := slice }}
-{{- range $h.hero_videos | default slice }}{{ if .video }}{{ $vids = $vids | append . }}{{ end }}{{ end }}
+{{- range $h.hero_videos | default slice }}{{ if and .video (not .hidden) }}{{ $vids = $vids | append . }}{{ end }}{{ end }}
 <section class="home">
   {{- if and $h.hero_enabled (gt (len $vids) 0) }}
   {{- $height := $h.hero_height | default 72 }}
