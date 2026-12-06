@@ -8,6 +8,16 @@
   const fade = parseFloat(hero.dataset.fade) || 1.2;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let cur = 0, paused = reduce, switching = false, visible = true;
+  const cta = hero.querySelector('.hero-cta');
+  // Video juures võib olla link (nt kampaanialeht) ja valik peita nimi/tagline.
+  function setExtras() {
+    const v = vids[cur];
+    if (cta) {
+      if (v.dataset.link) { cta.href = v.dataset.link; cta.textContent = v.dataset.linkText || '→'; cta.hidden = false; }
+      else cta.hidden = true;
+    }
+    hero.classList.toggle('hero-hide-title', v.hasAttribute('data-hide-title'));
+  }
 
   function setBtn() {
     btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
@@ -30,6 +40,7 @@
     playCur();
     v.classList.add('is-active');
     prev.classList.remove('is-active');
+    setExtras();
     setTimeout(() => { prev.pause(); switching = false; }, fade * 1000 + 50);
   }
   vids.forEach((v) => {
@@ -57,5 +68,6 @@
     if (document.hidden) vids[cur].pause(); else playCur();
   });
   setBtn();
+  setExtras();
   playCur();
 })();

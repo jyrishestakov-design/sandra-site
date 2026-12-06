@@ -1,5 +1,13 @@
 hero_enabled: true
 hero_videos:
+  - title: Kalendrid 2027 (jõulukampaania, ajutine)
+    video: /images/kalendrid-2027-et.mp4
+    video_en: /images/kalendrid-2027-en.mp4
+    poster: /images/kalendrid-2027-poster.webp
+    link: /pages/kalendrid/
+    link_text: Kalendrid 2027 →
+    link_text_en: Calendars 2027 →
+    hide_title: true
   - title: Jõgeva
     video: /images/hero-jogeva.mp4
     poster: /images/hero-jogeva.webp

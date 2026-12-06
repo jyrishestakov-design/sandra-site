@@ -81,6 +81,11 @@ collections:
               - { label: "Videofail (MP4)", name: video, widget: file, accept: "video/mp4", hint: "MP4 (H.264), soovitavalt lühike (5-20 s), laius 1600-1920 px ja alla 10 MB - mida väiksem fail, seda kiiremini avaleht avaneb. Heli eemaldatakse/ei mängita." }
               - { label: "Eelvaatepilt (poster)", name: poster, widget: image, required: false, hint: "Näidatakse enne video laadimist ja siis, kui külastaja on arvutis animatsioonid välja lülitanud. Soovitavalt video esimene kaader." }
               - { label: "Fookuspunkt", name: position, widget: string, required: false, hint: "Milline osa videost jääb kitsal ekraanil (telefonis) nähtavale. Nt center (vaikimisi), left, right, 30% 50%." }
+              - { label: "Ingliskeelne videofail (valikuline)", name: video_en, widget: file, accept: "video/mp4", required: false, hint: "Kui täidetud, näidatakse inglise lehel seda." }
+              - { label: "Nupu link (valikuline)", name: link, widget: string, required: false, hint: "Nt /pages/kalendrid/ - selle video ajal näidatakse nuppu. Inglise lehel lisatakse /en ise ette." }
+              - { label: "Nupu tekst", name: link_text, widget: string, required: false }
+              - { label: "Nupu tekst inglise keeles", name: link_text_en, widget: string, required: false }
+              - { label: "Peida nimi selle video ajal", name: hide_title, widget: boolean, required: false, default: false, hint: "Kasulik, kui videol endal on tekst." }
           - { label: "Kõrgus (% ekraani kõrgusest)", name: hero_height, widget: number, value_type: int, min: 40, max: 100, default: 72 }
           - { label: "Tumendus (0 = puudub, 0.6 = tume)", name: hero_overlay, widget: number, value_type: float, min: 0, max: 0.8, step: 0.05, default: 0.3, hint: "Tumendab videot, et valge nimi oleks loetav." }
           - { label: "Üleminek videote vahel (sekundites)", name: hero_fade, widget: number, value_type: float, min: 0, max: 4, step: 0.1, default: 1.2 }

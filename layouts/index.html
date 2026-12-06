@@ -11,12 +11,16 @@
   <div class="hero" style="--hero-h: {{ $height }}; --hero-dim: {{ $dim }}; --hero-fade: {{ $fade }}s;" data-fade="{{ $fade }}">
     <div class="hero-media" aria-hidden="true">
       {{- range $i, $v := $vids }}
+      {{- $src := $v.video }}{{ if and (eq site.Language.Lang "en") $v.video_en }}{{ $src = $v.video_en }}{{ end }}
+      {{- $lt := $v.link_text }}{{ if and (eq site.Language.Lang "en") $v.link_text_en }}{{ $lt = $v.link_text_en }}{{ end }}
       <video class="hero-video{{ if eq $i 0 }} is-active{{ end }}" muted playsinline
+        {{- with $v.link }} data-link="{{ if eq site.Language.Lang "en" }}/en{{ end }}{{ . }}" data-link-text="{{ $lt }}"{{ end }}
+        {{- if $v.hide_title }} data-hide-title{{ end }}
         preload="{{ if eq $i 0 }}auto{{ else }}metadata{{ end }}"
         {{- with $v.poster }} poster="{{ . }}"{{ end }}
         {{- with $v.position }} style="object-position: {{ . | safeCSS }}"{{ end }}
         {{- if eq (len $vids) 1 }} loop{{ end }}>
-        <source src="{{ $v.video }}" type="video/mp4">
+        <source src="{{ $src }}" type="video/mp4">
       </video>
       {{- end }}
     </div>
@@ -25,6 +29,7 @@
       {{- with $s.tagline | default "Artist · Writer · Curator" }}
       <p class="tagline">{{ . }}</p>
       {{- end }}
+      <a class="hero-cta" href="#" hidden></a>
     </div>
     <button class="hero-toggle" type="button" aria-label="{{ if eq site.Language.Lang "en" }}Pause video{{ else }}Peata video{{ end }}" aria-pressed="false"><span class="hero-toggle-icon"></span></button>
   </div>
