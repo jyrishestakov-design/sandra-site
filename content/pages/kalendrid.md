@@ -46,11 +46,14 @@ gallery:
 Sandra Jõgeva kunstikalendrid, **A3 formaadis seinakalendrid** (29,7 × 42 cm). 13 lehte: kaas ja 12 kuud, Eesti riigipühad on märgitud.
 
 **Pied-à-terre 2027**
-Kaadrid videoprojektist „Pied-à-terre“ (alates 2025). Jalad, kingad ja sukad Tallinnas, Tartus, Veneetsias, Trioras ja Benalmádenas.
+Kaadrid videoprojektist „Pied-à-terre“ (alates 2025). Jalad, kingad ja sukad Tallinnas, Tartus, Veneetsias, Molini di Trioras, Trioras ja Benalmádenas.  
+Videostillid: Jüri-Illimar Reinberg-Šestakov.
 
 **Bonjour Tristesse 2027**
-Kostüümid sarjast „Bonjour Tristesse / Kurbus kummaline tunne“. Fotod: Herkki-Erich Merila. Saadaval eesti ja inglise keeles.
+Fotod sarjast „Bonjour Tristesse / Kurbus kummaline tunne“. Fotod: Herkki-Erich Merila. Saadaval eesti ja inglise keeles.
 
 Sobib jõulukingiks.
+
+Iga kalendrit („Bonjour Tristesse“, „Pied-à-terre“ nii eesti kui inglise keeles) on olemas ainult 12 eksemplari. Kõik neist on käsitsi nummerdatud ja varustatud Sandra Jõgeva signatuuriga.
 
 **Hind ja tellimine:** [sandrajogeva@gmail.com](mailto:sandrajogeva@gmail.com?subject=Kalender%202027)

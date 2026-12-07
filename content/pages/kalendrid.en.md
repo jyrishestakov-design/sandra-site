@@ -46,11 +46,14 @@ gallery:
 Art calendars by Sandra Jõgeva, **A3 wall calendars** (29.7 × 42 cm). 13 pages: a cover and 12 months, with Estonian public holidays marked.
 
 **Pied-à-terre 2027**
-Stills from the video project “Pied-à-terre” (since 2025). Feet, shoes and stockings in Tallinn, Tartu, Venice, Triora and Benalmádena.
+Stills from the video project “Pied-à-terre” (since 2025). Feet, shoes and stockings in Tallinn, Tartu, Venice, Molini di Triora, Triora and Benalmádena.  
+Video stills: Jüri-Illimar Reinberg-Šestakov.
 
 **Bonjour Tristesse 2027**
-Costumes from the series “Bonjour Tristesse / Hello Sadness”. Photos: Herkki-Erich Merila. Available in Estonian and English.
+Photos from the series “Bonjour Tristesse / Hello Sadness”. Photos: Herkki-Erich Merila. Available in Estonian and English.
 
 A perfect Christmas gift.
+
+Each calendar (“Bonjour Tristesse” and “Pied-à-terre”, in both Estonian and English) is limited to only 12 copies. Every copy is hand-numbered and signed by Sandra Jõgeva.
 
 **Price and orders:** [sandrajogeva@gmail.com](mailto:sandrajogeva@gmail.com?subject=Calendar%202027)
