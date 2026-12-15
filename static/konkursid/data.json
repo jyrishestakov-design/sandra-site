@@ -1,152 +1,50 @@
 {
- "updated": "2026-11-30",
- "candidates": 161,
- "count": 24,
+ "updated": "2026-12-15",
+ "candidates": 163,
+ "count": 32,
  "items": [
   {
-   "id": "culture-moves-europe-2026-11",
-   "title": "Culture Moves Europe: individuaalne mobiilsus",
-   "org": "Euroopa Komisjon / Goethe-Institut",
-   "type": "Toetus",
+   "id": "binario-open-call-27-057ca5",
+   "title": "€10,000 Binário Open Call: Media Art and Performance 2027-2028 Portugal",
+   "org": "contemporaryperformance.com",
+   "source": "Contemporary Performance",
+   "type": "Näitus",
    "region": "Euroopa",
-   "deadline": "2026-11-30",
-   "summary": "7–60-päevane projekt partneriga mõnes teises Loova Euroopa riigis (õppida, luua, uurida või võrgustuda). Jooksvad kuutähtajad: 30.11, 31.01, 28.02, 31.03 ja 30.04. Üks toetus inimese kohta kuni juulini 2028.",
-   "amount": "85 €/päev + sõit 400 € (+ roheline lisa 400 €)",
-   "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+   "deadline": "2026-12-23",
+   "summary": "Binário open call offers €10,000, a Braga residency, and premieres at gnration and Teatro das Figuras, Portugal, for emerging artists. Deadline: Dec 29.",
+   "amount": "Award / Support: €10,000 plus VAT where applicable, covering all project costs; artistic residency at gnration; technical residency at Teatro das Figuras; two public…",
+   "url": "https://contemporaryperformance.com/2026/12/06/binario-open-call-27",
    "needsPartner": false,
-   "added": "2026-10-29",
-   "source": "käsitsi",
-   "check": false
+   "check": false,
+   "score": 5,
+   "reasons": [
+    "osalustasu puudub",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
   },
   {
-   "id": "archaive-residency-ai-and-cultural-memory-2027-germany-italy-ddee99",
-   "title": "ARCHAIVE: Residency on AI and Cultural Memory 2027 (Germany, Italy, Netherlands, Portugal, Spain, Remote)",
-   "org": "ARCHAIVE",
+   "id": "oasis-park-2027-photography-and-moving-image-italy-57cdc0",
+   "title": "OASis In the Park 2027 in Photography and Moving Image (Italy)",
+   "org": "theoasisproject.eu",
    "source": "On the Move",
    "type": "Residentuur",
    "region": "Euroopa",
-   "deadline": "2026-12-07",
-   "summary": "ARCHAIVE invites emerging and mid-career artists to critically engage with generative AI through the lens of cultural memory. Six media art archives, held by five European partners and spanning the 1960s to today, provide the starting point. These partners are in Germany, Italy, Netherlands, Portugal, and Spain, and the residencies have different dates throughout 2027.",
-   "amount": "Each selected artist receives a 5,000 EUR artist fee.",
-   "url": "https://archaive.eu/news/international-open-call-for-artists/",
-   "infoUrl": "https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory-2027-germany-italy-netherlands-portugal-spain-remote",
+   "deadline": "2026-12-24",
+   "summary": "OASis In the Park is an artistic residency at Parco San Laise, a former NATO base in Bagnoli, Naples.",
+   "amount": "Artist fee: 1,300 EUR; Artist fee: €1,300",
+   "url": "https://theoasisproject.eu/fcw-third-call",
+   "infoUrl": "https://on-the-move.org/news/oasis-park-2027-photography-and-moving-image-italy",
    "infoLabel": "Kuulutus: On the Move",
    "needsPartner": false,
    "check": true,
-   "score": 9,
+   "score": 8,
    "reasons": [
     "kunstnikutasu",
-    "lühike residentuur (~21 p)",
-    "avatud rahvusvaheliselt / Eestile",
+    "lühike residentuur (~15 p)",
     "meedium sobib"
    ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "zmina-resilience-international-showcasing-co-creation-projec-5b65ba",
-   "title": "ZMINA: Resilience International Showcasing of Co-creation Projects Ukraine–Creative Europe Countries",
-   "org": "ZMINA",
-   "source": "On the Move",
-   "type": "Toetus",
-   "region": "Euroopa",
-   "deadline": "2026-12-14",
-   "summary": "IZOLYATSIA Foundation (UA) and Malý Berlín (SK) together with Trans Europe Halles (SE) announces the rolling open call for cultural and arts organisations within the ZMINA: Resilience project, strand ‘Support for international showcasing of co-creation projects’.",
-   "amount": "Grant amount: up to 50,000 EUR, covering up to 90% of total project costs (which can include travel costs); Grant amount: up to 50,000 €, covering up to 90% of total…",
-   "url": "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-1",
-   "infoUrl": "https://on-the-move.org/news/zmina-resilience-international-showcasing-co-creation-projects-ukraine-creative-europe",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "sõit",
-    "avatud rahvusvaheliselt / Eestile"
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "id": "interim-creative-director-5757b2",
-   "title": "Interim Creative Director",
-   "org": "creativecrawley.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-14",
-   "summary": "The Interim Creative Director is responsible for securing and shaping Creative Crawley’s future. We are looking for a self-motivated, entrepreneurial leader to support the charity into a new chapter, building on the business model to 2029 to create a sustainable, thriving future.",
-   "amount": "Remuneration: £30,000 fee.",
-   "url": "https://creativecrawley.com/get_involved/interim-creative-director/",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/interim-creative-director",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "associazione-manifestazioni-ascona-festival-artisti-di-strad-953b8a",
-   "title": "Associazione Manifestazioni Ascona: Festival Artisti di Strada Ascona 2027 for Street Artists (Switzerland)",
-   "org": "Associazione Manifestazioni Ascona",
-   "source": "On the Move",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-15",
-   "summary": "Associazione Manifestazioni Ascona is calling for applications from street artists for the Festival Artisti di Strada Ascona, 14–16 May 2027.",
-   "amount": "Each artist will receive a travel reimbursement of 500 EUR, including possible overnight stays along the way for those coming from further afield.",
-   "url": "https://form.jotform.com/242621680189359",
-   "infoUrl": "https://on-the-move.org/news/associazione-manifestazioni-ascona-festival-artisti-di-strada-ascona-2027-street-artists",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "european-media-art-festival-emaf-2027-international-open-cal-ebb279",
-   "title": "European Media Art Festival – EMAF 40",
-   "org": "emaf.filmchief.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-15",
-   "summary": "The European Media Art Festival invites submissions of recent works for its Film, Installation and Expanded sections. Entries are free and will close once 2,200 submissions are received, or by 15 December 2026 at the latest.",
-   "amount": "",
-   "url": "https://emaf.filmchief.com/entry-forms",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/european-media-art-festival-emaf-2027-international-open-call",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-16"
-  },
-  {
-   "id": "wyn-edition-iii-open-call-for-an-artist-commission-8798aa",
-   "title": "Wyn Edition III: Open Call for an Artist Commission",
-   "org": "artrabbit.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-20",
-   "summary": "Focal Point Gallery (Southend-on-Sea) and Wyn invite an artist to create Wyn Edition III, an original artwork spanning 100 bottles of still wine grown and produced in Essex's Crouch Valley. As vineyards reshape the county's landscape, the commission explores Essex's changing identity and turns the bottle into both artwork and record of place.",
-   "amount": "A £3,000 artist fee, plus a production budget, to create an artwork for 100 wine bottles.",
-   "url": "https://www.artrabbit.com/artist-opportunities/2026/december/wyn-edition-iii-open-call-for-an-artist-commission",
-   "needsPartner": false,
-   "check": true,
-   "score": 7,
-   "reasons": [
-    "kunstnikutasu",
-    "tootmiseelarve",
-    "meedium sobib"
-   ],
-   "added": "2026-11-23"
+   "added": "2026-12-15"
   },
   {
    "id": "pennsylvania-academy-of-the-fine-arts-pafa-chief-curator-198480",
@@ -170,25 +68,50 @@
    "added": "2026-11-30"
   },
   {
-   "id": "g-a-mamidakis-foundation-art-prize-2027-e07b8f",
-   "title": "G. & A. Mamidakis Foundation Art Prize 2027",
+   "id": "g-mamidakis-foundation-art-prize-2027-greece-6fb163",
+   "title": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
    "org": "gnamamidakisfoundation.org",
-   "source": "ArtRabbit",
+   "source": "On the Move",
    "type": "Toetus",
-   "region": "Maailm",
+   "region": "Euroopa",
    "deadline": "2026-12-30",
-   "summary": "Mamidakis Foundation invites international artists to propose a large-scale, site-specific sculptural installation for permanent outdoor display in Agios Nikolaos, Crete. The winning work will become part of the Foundation’s art collection and local cultural heritage.",
-   "amount": "",
+   "summary": "The G. & A. Mamidakis Foundation Art Prize supports contemporary artists by offering them the opportunity to create a new, site-specific artwork which will remain on permanent display in Agios Nikolaos, Crete, will become part of the Foundation’s art collection, and will join an important cultural heritage as well.",
+   "amount": "The selected proposal will receive an award of 15,000 EUR and the Foundation will cover all production and installation costs.",
    "url": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/g-a-mamidakis-foundation-art-prize-2027",
+   "infoUrl": "https://on-the-move.org/news/g-mamidakis-foundation-art-prize-2027-greece",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 8,
+   "reasons": [
+    "kunstnikutasu",
+    "transport",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "open-call-russel-hill-road-croydon-150494",
+   "title": "Open Call - Russel Hill Road, Croydon",
+   "org": "artelier.com",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2026-12-30",
+   "summary": "A public artwork is to be commissioned for a new residential development at Russell Hill Road, in Purley, Croydon. The public artwork will take the form of metalwork integrated into the railing at the front of the site.",
+   "amount": "What you get: Total Budget: £29,750.",
+   "url": "https://www.artelier.com/russell-hill-open-call",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/open-call--russel-hill-road-croydon",
    "infoLabel": "Kuulutus: ArtRabbit",
    "needsPartner": false,
    "check": true,
-   "score": 3,
+   "score": 7,
    "reasons": [
+    "kunstnikutasu",
+    "tootmiseelarve",
     "meedium sobib"
    ],
-   "added": "2026-11-09"
+   "added": "2026-12-15"
   },
   {
    "id": "telliskivi-galeriid-open-call",
@@ -204,6 +127,30 @@
    "added": "2026-11-02",
    "source": "käsitsi",
    "check": false
+  },
+  {
+   "id": "5th-dancing-routes-komotini-festival-greece-922d6d",
+   "title": "5th Dancing Routes Komotini Festival (Greece)",
+   "org": "dancingrouteskomotini.gr",
+   "source": "On the Move",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2026-12-31",
+   "summary": "Dancing Routes is calling for applications from artists and creative groups working in contemporary dance, performance, and the performing arts to apply for its fifth edition, 16–18 April 2027 in Komotini, Greece.",
+   "amount": "The festival covers travel expenses (flight or intercity bus tickets) up to 150 EUR, as well as transfers to and from Alexandroupolis Airport.; The festival covers…",
+   "url": "https://www.dancingrouteskomotini.gr/open-call/",
+   "infoUrl": "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 9,
+   "reasons": [
+    "kunstnikutasu",
+    "sõit",
+    "majutus",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
   },
   {
    "id": "george-town-festival-2027-international-open-call-malaysia-0da791",
@@ -225,6 +172,28 @@
     "meedium sobib"
    ],
    "added": "2026-11-30"
+  },
+  {
+   "id": "ren-air-2027-digital-residency-online-ca02a3",
+   "title": "Ren AiR 2027 Digital Residency (Online)",
+   "org": "ren.global",
+   "source": "On the Move",
+   "type": "Residentuur",
+   "region": "Maailm",
+   "deadline": "2026-12-31",
+   "summary": "ren AiR is calling for applications from artists worldwide, regardless of where they are based, for their online residency.",
+   "amount": "Four selected artists will each receive a 5,000 USD grant to develop and realise a creative project of their choice, with complete flexibility over where they are…",
+   "url": "https://www.ren.global/air",
+   "infoUrl": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "kestus teadmata",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
   },
   {
    "id": "pollock-krasner-foundation-artist-grants-cb3f55",
@@ -269,28 +238,6 @@
    "added": "2026-11-04"
   },
   {
-   "id": "ren-air-artist-in-residence-program-f5b1e3",
-   "title": "ren AiR - Artist in Residence Program",
-   "org": "ren.global",
-   "source": "ArtRabbit",
-   "type": "Residentuur",
-   "region": "Maailm",
-   "deadline": "2026-12-31",
-   "summary": "Applications to ren artist-in-residence (AiR) program are now open. $5,000 to make the work you’ve been waiting to make, and document your process in a “digital residency” on ren.",
-   "amount": "Four categories and four $5k grand prize winners.; One Grand Prize winner per category, selected by a jury of established artists, curators and educators, will receive…",
-   "url": "https://www.ren.global/air",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/ren-air--artist-in-residence-program",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "kestus teadmata",
-    "meedium sobib"
-   ],
-   "added": "2026-11-30"
-  },
-  {
    "id": "public-art-commission-220-blackfriars-road-687ff8",
    "title": "Public Art Commission: 220 Blackfriars Road",
    "org": "southwarkcharities.co.uk",
@@ -311,6 +258,49 @@
     "meedium sobib"
    ],
    "added": "2026-11-09"
+  },
+  {
+   "id": "jam-on-the-marsh-festival-open-call-2027-d5317f",
+   "title": "JAM on the Marsh Festival Open Call 2027",
+   "org": "jamconcert.org",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-01-04",
+   "summary": "Submit proposals for exhibitions, installations, pop-ups and performances in public spaces across Romney Marsh. Selected artists are matched with local venues to feature in the July 2027 festival alongside concerts, theatre and community projects.",
+   "amount": "Kaetud: kunstnikutasu",
+   "url": "https://www.jamconcert.org/call-for-artists",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/jam-on-the-marsh-festival-open-call-2027",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": false,
+   "score": 8,
+   "reasons": [
+    "osalustasu puudub",
+    "kunstnikutasu",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "open-call-exhibit-at-66-hair-and-lifestyle-in-glasgow-a031d9",
+   "title": "Open Call: exhibit at @66 Hair and Lifestyle in Glasgow",
+   "org": "artrabbit.com",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-01-04",
+   "summary": "We're transforming our Glasgow salon into a commission-free selling space for artists to show their work. We've always filled our salons with art and we can't wait to hear from new artists who want to be part of the next step in our art journey.",
+   "amount": "",
+   "url": "https://www.artrabbit.com/artist-opportunities/2027/january/open-call-exhibit-at-66-hair-and-lifestyle-in-glasgow",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "osalustasu puudub",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
   },
   {
    "id": "artist-callout-large-scale-participatory-game-5c5e37",
@@ -334,6 +324,29 @@
     "meedium sobib"
    ],
    "added": "2026-11-23"
+  },
+  {
+   "id": "48-stunden-neukolln-2027-6d58e4",
+   "title": "Berlin Art Festival Open Call: 48 Stunden Neukölln 2027",
+   "org": "contemporaryperformance.com",
+   "source": "Contemporary Performance",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-01-10",
+   "summary": "Berlin art festival open call for 48 Stunden Neukölln 2027. Show work in Neukölln on the theme Soft Rituals, no application fee listed. Deadline Jan 10, 2027.",
+   "amount": "Artists cover GEMA fees for music, possible Tempelhofer Feld permit charges, indoor permits, and a €20.00 flag deposit.",
+   "url": "https://contemporaryperformance.com/2026/11/18/48-stunden-neukolln-2027",
+   "needsPartner": false,
+   "check": false,
+   "score": 11,
+   "reasons": [
+    "osalustasu puudub",
+    "kunstnikutasu",
+    "tootmiseelarve",
+    "avatud rahvusvaheliselt / Eestile",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
   },
   {
    "id": "schwabach-ortung-15-2027",
@@ -370,6 +383,118 @@
     "meedium sobib"
    ],
    "added": "2026-11-30"
+  },
+  {
+   "id": "production-manager-0bc1ca",
+   "title": "Production Manager",
+   "org": "creativecrawley.com",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-01-13",
+   "summary": "Creative Crawley is an arts charity bringing arts and culture to life in everyday spaces across Crawley, West Sussex. We’re looking for an experienced, pro-active Production Manager to lead on the production for our season of play 2027.",
+   "amount": "What you get: Fee: £6,000 (including VAT).; Remuneration: £6,000 fee inc VAT.",
+   "url": "https://creativecrawley.com/get_involved/production-manager/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/production-manager",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 4,
+   "reasons": [
+    "tootmiseelarve",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "kuopio-dance-festival-international-performance-proposals-20-f77004",
+   "title": "Kuopio Dance Festival: International Performance Proposals for 2027 Gala (Finland)",
+   "org": "Kuopio Dance Festival",
+   "source": "On the Move",
+   "type": "Näitus",
+   "region": "Põhjamaad ja Baltikum",
+   "deadline": "2027-01-15",
+   "summary": "Kuopio Dance Festival is inviting international performance proposals for its 2027 Gala, seeking high-quality professional dance works and excerpts for inclusion in the festival programme.",
+   "amount": "Kaetud: kunstnikutasu, sõit",
+   "url": "https://kuopiodancefestival.fi/en/open-call-international-performance-proposals-for-gala-2027-2/",
+   "infoUrl": "https://on-the-move.org/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 6,
+   "reasons": [
+    "kunstnikutasu",
+    "sõit",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "director-newlyn-art-gallery-the-exchange-a78f43",
+   "title": "Director – Newlyn Art Gallery & The Exchange",
+   "org": "newlynartgallery.co.uk",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-01-18",
+   "summary": "Seeking a visionary Director to lead Newlyn Art Gallery and The Exchange in West Cornwall. Building on a strong socially engaged art legacy, the role shapes an ambitious programme connecting local communities with the wider art world while securing financial foundations.",
+   "amount": "",
+   "url": "https://newlynartgallery.co.uk/opportunities/vacancy-gallery-director/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/director-newlyn-art-gallery-the-exchange",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cultureandhealth-platform-european-call-projects-culture-and-7ccf4d",
+   "title": "CultureAndHealth Platform: European Call for Projects in Culture and Health 2026-2027 (Remote)",
+   "org": "CultureAndHealth Platform",
+   "source": "On the Move",
+   "type": "Toetus",
+   "region": "Maailm",
+   "deadline": "2027-01-31",
+   "summary": "The CultureAndHealth Platform is now inviting project proposals for its second European call, offering a valuable opportunity to contribute to a transformative European initiative. The call supports projects developed jointly across culture and the arts and one or more of the following sectors: health, care, education, and social/community work.",
+   "amount": "Applications are assessed through a two-stage process, and eight working grants of 8,000 EUR each will be awarded from May/June 2027 onwards.; For the artists’ days,…",
+   "url": "https://www.cultureandhealth.eu/calls/european-call-for-projects-in-culture-and-health-2/",
+   "infoUrl": "https://on-the-move.org/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 5,
+   "reasons": [
+    "sõit",
+    "avatud rahvusvaheliselt / Eestile",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "prince-claus-seed-awards-emerging-artists-and-cultural-pract-b24649",
+   "title": "Prince Claus Seed Awards for Emerging Artists and Cultural Practitioners 2027",
+   "org": "princeclausfund.nl",
+   "source": "On the Move",
+   "type": "Toetus",
+   "region": "Euroopa",
+   "deadline": "2027-01-31",
+   "summary": "The Prince Claus Fund is calling for applications from emerging artists and cultural practitioners who work in contexts where cultural expression is under pressure for the 2027 Seed Award. The Prince Claus Fund offers 100 Awards.",
+   "amount": "Recipients receive a grant of 5,000 EUR to invest in developing their artistic and cultural practice on their own terms.; Each Seed Award recipient receives €5,000 to…",
+   "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+   "infoUrl": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "kunstnikutasu",
+    "meedium sobib",
+    "alustavatele kunstnikele"
+   ],
+   "added": "2026-12-15"
   },
   {
    "id": "open-call-12th-international-art-prize-druck-german-pressure-11d50f",
@@ -415,6 +540,27 @@
    "added": "2026-11-30"
   },
   {
+   "id": "new-year-new-skill-make-2027-creative-70804c",
+   "title": "New Year, New Skill: Make 2027 Creative",
+   "org": "westdean.ac.uk",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Maailm",
+   "deadline": "2027-02-03",
+   "summary": "Start the new year by making time for creativity at West Dean. Whether you've always wanted to try something new, are looking to develop an existing skill or simply want to spend more time making, our short courses offer the opportunity to explore your creativity in a hands-on, supportive environment.",
+   "amount": "",
+   "url": "https://www.westdean.ac.uk/short-courses/courses",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/february/new-year-new-skill-make-2027-creative",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
+  },
+  {
    "id": "202627-spector-craft-prize-for-emerging-artists-009ead",
    "title": "2026–27 Spector Craft Prize for Emerging Artists",
    "org": "spectorcraftprize.org",
@@ -453,6 +599,28 @@
    "infoUrl": "https://apexart.org/opencallsfaqs.php",
    "infoLabel": "KKK: kes võib taotleda",
    "check": false
+  },
+  {
+   "id": "zmina-resilience-international-showcasing-co-creation-projec-5b65ba",
+   "title": "ZMINA: Resilience International Showcasing of Co-creation Projects Ukraine–Creative Europe Countries",
+   "org": "ZMINA",
+   "source": "On the Move",
+   "type": "Toetus",
+   "region": "Euroopa",
+   "deadline": "2027-03-15",
+   "summary": "IZOLYATSIA Foundation (UA) and Malý Berlín (SK) together with Trans Europe Halles (SE) announces the rolling open call for cultural and arts organisations within the ZMINA: Resilience project, strand ‘Support for international showcasing of co-creation projects’.",
+   "amount": "Grant amount: up to 50,000 EUR, covering up to 90% of total project costs (which can include travel costs); Grant amount: up to 50,000 €, covering up to 90% of total…",
+   "url": "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-1",
+   "infoUrl": "https://on-the-move.org/news/zmina-resilience-international-showcasing-co-creation-projects-ukraine-creative-europe",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "sõit",
+    "avatud rahvusvaheliselt / Eestile"
+   ],
+   "added": "2026-11-30"
   },
   {
    "id": "viewpoint-international-video-art-open-call-98c479",
@@ -497,6 +665,29 @@
     "meedium sobib"
    ],
    "added": "2026-11-23"
+  },
+  {
+   "id": "exhibit-in-helsinki-white-rabbit-gallery-programme-20272028-e2b7f3",
+   "title": "Exhibit in Helsinki: White Rabbit Gallery Programme 2027–2028",
+   "org": "white.rabbit.gallery",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-05-31",
+   "summary": "Exhibition Opportunity: Exhibit in Helsinki: White Rabbit Gallery Programme 2027–2028",
+   "amount": "Kaetud: transport",
+   "url": "https://white.rabbit.gallery/artists-and-curators",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/may/exhibit-in-helsinki-white-rabbit-gallery-programme-20272028",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": false,
+   "score": 7,
+   "reasons": [
+    "osalustasu puudub",
+    "transport",
+    "meedium sobib"
+   ],
+   "added": "2026-12-15"
   }
  ]
 }
