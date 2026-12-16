@@ -60,7 +60,7 @@ Pärnu Museum
 
 **Solo exhibitions**
 
-2026 “Do You Know What Happened to Hanif Kureishi?”, Mikrogalerii opening exhibition, Tartu
+2026 “Do You Know What Happened to Hanif Kureishi?”, MIGA Microgallery opening exhibition, Tartu
 2026 “Big Blue”, Writers’ House, Tallinn
 2026 “Servant of the People”, Metropol Gallery, Tallinn
 2025 “Pied-à-terre”, Lai tn 36 studio, Tallinn
@@ -109,7 +109,7 @@ Pärnu Museum
 2022 “Woman & Woman”, curator Marian Grau, Pärnu City Gallery
 2020 “Pärnu Fotofest”, curator Marian Grau, Pärnu Central Library
 2019 “Woman & Woman”, curator Marian Grau, Pärnu City Gallery
-2018 13th Baltic Triennial, curator Vincent Honoré, kim?, Riga
+2018 13th Baltic Triennial, curator Vincent Honoré, kim? Contemporary Art Centre, Riga
 2016 Idealists, curator Karin Paulus, Tallinn Art Hall
 2015 From Explosion to Plateau, Tartu Art Museum (Avangard)
 2014 Art Container, retrospective exhibition, Pärnu City Gallery
@@ -128,10 +128,10 @@ Pärnu Museum
 **Performances (selection)**
 
 2022 “Talking Heads – Once in a Lifetime”, with Teet Raudsepp, Von Krahl
-2021 “The Struggle for Resources”, ... (Kolm Punkti), Haihahtus, Finland
+2021 “The Struggle for Resources” (Kolm Punkti), Haihatus, Finland
 2020 “Twenty-Two – The Last Taxi”, ArtDepoo Gallery
-2019 "The Chauvinist's Birthday", group ... (Kolm Punkti/Three Dots), New World Spectacle festival, Tampere, Finland
-2018 "Tit Show", 13th Baltic Triennial, kim?, Riga
+2019 "The Chauvinist's Birthday", group Kolm Punkti / Three Dots, New World Spectacle festival, Tampere, Finland
+2018 "Tit Show", 13th Baltic Triennial, kim? Contemporary Art Centre, Riga
 2017 "EV 100: Greek Edition", Prelude, Vilnius Contemporary Art Centre
 2016 Klatsch: Part II, performance. Kuku Club, Tallinn Art Week
 2016 Artists during the Post-Capitalist Era: Invincible Business Plans, performance. Conference "Art in the Digital Capitalist Age", Kultuurikatel

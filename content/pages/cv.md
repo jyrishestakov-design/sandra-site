@@ -67,7 +67,7 @@ Pärnu Muuseum
 
 **Isikunäitused**
 
-2026 „Kas sa tead, mis Hanif Kureishiga juhtus?“, Mikrogalerii avanäitus, Tartu
+2026 „Kas sa tead, mis Hanif Kureishiga juhtus?“, MIGA Mikrogalerii avanäitus, Tartu
 2026 „Suur sinine“, Tallinna Kirjanike Maja, Tallinn
 2026 „Rahva teener“, galerii Metropol, Tallinn
 2025 „Pied-à-terre“, Lai tn 36 stuudio, Tallinn
@@ -116,7 +116,7 @@ Pärnu Muuseum
 2022 „Naine & naine“, kuraator Marian Grau, Pärnu Linnagalerii
 2020 „Pärnu Fotofest“, kuraator Marian Grau, Pärnu Keskraamatukogu
 2019 „Naine & naine“, kuraator Marian Grau, Pärnu Linnagalerii
-2018 XIII Balti Triennaal, kuraator Vincent Honoré, kim?, Riia
+2018 XIII Balti Triennaal, kuraator Vincent Honoré, kim? kaasaegse kunsti keskus, Riia
 2016 Idealistid, kuraator Karin Paulus, Tallinna Kunstihoone
 2015 Plahvatusest tasandikule, Tartu Kunstimuuseum (Avangard)
 2014 Art Container, retrospektiivnäitus, Pärnu Linnagalerii
@@ -135,10 +135,10 @@ Pärnu Muuseum
 **Performance'id (valik)**
 
 2022 „Rääkivad pead – üks kord eluea jooksul“, koos Teet Raudsepaga, Von Krahl
-2021 „Võitlus ressursside pärast“, …(Kolm Punkti), Haihahtus, Soome
+2021 „Võitlus ressursside pärast“ (Kolm Punkti), Haihatus, Soome
 2020 „Kakskümmend kaks – viimane taks“, ArtDepoo galerii
-2019 „Šovinisti sünnipäev“, rühmitus ... (Kolm Punkti/Three Dots), festival New World Spectacle, Tampere, Soome
-2018 „Tit Show“, XIII Balti Triennaal, kim?, Riia
+2019 „Šovinisti sünnipäev“, rühmitus Kolm Punkti / Three Dots, festival New World Spectacle, Tampere, Soome
+2018 „Tit Show“, XIII Balti Triennaal, kim? kaasaegse kunsti keskus, Riia
 2017 „EV 100: Greek Edition“, Prelude, Vilniuse Kaasaegse Kunsti Keskus
 2016 Klatsh: II osa, etendus. Kuku klubi, Tallinn Art Week
 2016 Artists during Post Capitalist Era: Invincible Business Plans, etendus. Konverents Kunst digikapitalistlikul ajastul, Kultuurikatel
