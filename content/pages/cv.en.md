@@ -106,7 +106,7 @@ Pärnu Museum
 2026 “Ebbs and Flows. Art and Sport in Dialogue”, curator Eneli Valge, ArtDepoo, Tallinn
 2024 “KOOS|KÕLA”, curator Mareli Reinhold, Pärnu Museum
 2022 “Art in the Comfort Zone? The Estonian 2000s”, curator Eha Komissarov, Kumu
-2022 “Woman & Woman”, curator Marian Grau, Pärnu City Gallery
+2021 “Woman & Woman”, curator Marian Grau, Pärnu City Gallery
 2020 “Pärnu Fotofest”, curator Marian Grau, Pärnu Central Library
 2019 “Woman & Woman”, curator Marian Grau, Pärnu City Gallery
 2018 13th Baltic Triennial, curator Vincent Honoré, kim? Contemporary Art Centre, Riga

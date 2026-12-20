@@ -113,7 +113,7 @@ Pärnu Muuseum
 2026 „Tõusud ja mõõnad. Kunst ja sport dialoogis“, kuraator Eneli Valge, ArtDepoo, Tallinn
 2024 “KOOS|KÕLA“, kuraator Mareli Reinhold, Pärnu Muuseum
 2022 „Kunst mugavustsoonis? Nullindad Eesti kunstis“, kuraator Eha Komissarov, Kumu
-2022 „Naine & naine“, kuraator Marian Grau, Pärnu Linnagalerii
+2021 „Naine & naine“, kuraator Marian Grau, Pärnu Linnagalerii
 2020 „Pärnu Fotofest“, kuraator Marian Grau, Pärnu Keskraamatukogu
 2019 „Naine & naine“, kuraator Marian Grau, Pärnu Linnagalerii
 2018 XIII Balti Triennaal, kuraator Vincent Honoré, kim? kaasaegse kunsti keskus, Riia
