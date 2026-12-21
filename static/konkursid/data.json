@@ -1,54 +1,11 @@
 {
- "updated": "2026-12-15",
- "candidates": 163,
- "count": 32,
+ "updated": "2026-12-21",
+ "candidates": 170,
+ "count": 41,
  "items": [
   {
-   "id": "binario-open-call-27-057ca5",
-   "title": "€10,000 Binário Open Call: Media Art and Performance 2027-2028 Portugal",
-   "org": "contemporaryperformance.com",
-   "source": "Contemporary Performance",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-23",
-   "summary": "Binário open call offers €10,000, a Braga residency, and premieres at gnration and Teatro das Figuras, Portugal, for emerging artists. Deadline: Dec 29.",
-   "amount": "Award / Support: €10,000 plus VAT where applicable, covering all project costs; artistic residency at gnration; technical residency at Teatro das Figuras; two public…",
-   "url": "https://contemporaryperformance.com/2026/12/06/binario-open-call-27",
-   "needsPartner": false,
-   "check": false,
-   "score": 5,
-   "reasons": [
-    "osalustasu puudub",
-    "meedium sobib"
-   ],
-   "added": "2026-12-15"
-  },
-  {
-   "id": "oasis-park-2027-photography-and-moving-image-italy-57cdc0",
-   "title": "OASis In the Park 2027 in Photography and Moving Image (Italy)",
-   "org": "theoasisproject.eu",
-   "source": "On the Move",
-   "type": "Residentuur",
-   "region": "Euroopa",
-   "deadline": "2026-12-24",
-   "summary": "OASis In the Park is an artistic residency at Parco San Laise, a former NATO base in Bagnoli, Naples.",
-   "amount": "Artist fee: 1,300 EUR; Artist fee: €1,300",
-   "url": "https://theoasisproject.eu/fcw-third-call",
-   "infoUrl": "https://on-the-move.org/news/oasis-park-2027-photography-and-moving-image-italy",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 8,
-   "reasons": [
-    "kunstnikutasu",
-    "lühike residentuur (~15 p)",
-    "meedium sobib"
-   ],
-   "added": "2026-12-15"
-  },
-  {
    "id": "pennsylvania-academy-of-the-fine-arts-pafa-chief-curator-198480",
-   "title": "Pennsylvania Academy of the Fine Arts (PAFA): Chief Curator",
+   "title": "Job: Pennsylvania Academy of the Fine Arts (PAFA): Chief Curator",
    "org": "judithpineiroconsulting.com",
    "source": "ArtRabbit",
    "type": "Näitus",
@@ -66,6 +23,27 @@
     "meedium sobib"
    ],
    "added": "2026-11-30"
+  },
+  {
+   "id": "the-signature-art-prize-444054",
+   "title": "Prizes and Awards: The Signature Art Prize",
+   "org": "tally.so",
+   "source": "ArtRabbit",
+   "type": "Toetus",
+   "region": "Maailm",
+   "deadline": "2026-12-29",
+   "summary": "Founded by DegreeArt Directors Isobel Beauchamp and Elinor Olisa, The Signature Art Prize aims to cultivate the remarkable talent in emerging artists by celebrating, capturing and developing each individual's distinctive artistic identity and recognisable ‘signature style’. Who can apply: The prize is open to all artists currently studying, and those who have graduated from an…",
+   "amount": "",
+   "url": "https://tally.so/r/J9adWR",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/the-signature-art-prize",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
   },
   {
    "id": "g-mamidakis-foundation-art-prize-2027-greece-6fb163",
@@ -92,7 +70,7 @@
   },
   {
    "id": "open-call-russel-hill-road-croydon-150494",
-   "title": "Open Call - Russel Hill Road, Croydon",
+   "title": "Commission: Open Call - Russel Hill Road, Croydon",
    "org": "artelier.com",
    "source": "ArtRabbit",
    "type": "Näitus",
@@ -112,6 +90,30 @@
     "meedium sobib"
    ],
    "added": "2026-12-15"
+  },
+  {
+   "id": "rebuilt-for-flight-artist-residency-2027-533583",
+   "title": "Rebuilt for Flight — Artist Residency 2027",
+   "org": "kinono.gr",
+   "source": "ArtRabbit",
+   "type": "Residentuur",
+   "region": "Euroopa",
+   "deadline": "2026-12-30",
+   "summary": "KOINONO – The Tinos Art Gathering issues an international open call to artists, creators, researchers and artistic or interdisciplinary groups to participate in the international artist residency Rebuilt For Flight. The programme will select Up to 12 projects, to be developed in 12 dovecotes on Tinos during a 20-day October 2027 residency.",
+   "amount": "Kaetud: kunstnikutasu, tootmiseelarve",
+   "url": "https://www.kinono.gr/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/rebuilt-for-flight-artist-residency-2027",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 11,
+   "reasons": [
+    "kunstnikutasu",
+    "tootmiseelarve",
+    "lühike residentuur (~20 p)",
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
   },
   {
    "id": "telliskivi-galeriid-open-call",
@@ -303,6 +305,27 @@
    "added": "2026-12-15"
   },
   {
+   "id": "olbrich-botanical-gardens-2027-gleam-light-based-installatio-b6c90d",
+   "title": "Olbrich Botanical Gardens: 2027 GLEAM Light-based Installations (USA)",
+   "org": "Olbrich Botanical Gardens",
+   "source": "On the Move",
+   "type": "Näitus",
+   "region": "Maailm",
+   "deadline": "2027-01-06",
+   "summary": "Olbrich Botanical Gardens invites proposals for large-scale, light-based art for GLEAM, Art in a New Light, a public art exhibition situated within a 16-acre Midwest landscape or 10,000 sq ft tropical conservatory.",
+   "amount": "Olbrich Gardens will consider installation budgets of 5,000 USD–30,000 USD.",
+   "url": "https://www.olbrichgleam.org/submit-a-proposal",
+   "infoUrl": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
+  },
+  {
    "id": "artist-callout-large-scale-participatory-game-5c5e37",
    "title": "Artist Callout: Large-Scale Participatory Game",
    "org": "creativecrawley.com",
@@ -324,6 +347,26 @@
     "meedium sobib"
    ],
    "added": "2026-11-23"
+  },
+  {
+   "id": "nolanyc-research-fellowship-6c1401",
+   "title": "NOLA/NYC Research Fellowship",
+   "org": "artrabbit.com",
+   "source": "ArtRabbit",
+   "type": "Toetus",
+   "region": "Maailm",
+   "deadline": "2027-01-09",
+   "summary": "The ARCAthens NOLA–NYC Research Fellowship is an open-call, non-project-based residency that supports Greece-based visual artists and curators through an independent jury process. Fellows are not selected to complete a specific body of work or to produce deliverables.",
+   "amount": "Kaetud: kunstnikutasu",
+   "url": "https://www.artrabbit.com/artist-opportunities/2027/january/nolanyc-research-fellowship",
+   "needsPartner": false,
+   "check": true,
+   "score": 6,
+   "reasons": [
+    "kunstnikutasu",
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
   },
   {
    "id": "48-stunden-neukolln-2027-6d58e4",
@@ -430,6 +473,29 @@
    "added": "2026-12-15"
   },
   {
+   "id": "the-hari-art-prize-hong-kong-2027-97b3a4",
+   "title": "The Hari Art Prize Hong Kong 2027",
+   "org": "thehariartprize.com",
+   "source": "ArtRabbit",
+   "type": "Toetus",
+   "region": "Maailm",
+   "deadline": "2027-01-15",
+   "summary": "The Hari Art Prize Hong Kong is back for its fourth year to celebrate the diverse artistic talent of its home city. All mediums, disciplines, crafts, styles, and themes welcome.",
+   "amount": "What you get: The winner receives a cash prize of HK$100,000 and the two runners-ups receive HK$20,000.; HK$100,000 Prize; HK$100,000 Prize",
+   "url": "https://thehariartprize.com",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/the-hari-art-prize-hong-kong-2027",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": false,
+   "score": 7,
+   "reasons": [
+    "osalustasu puudub",
+    "kunstnikutasu",
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
+  },
+  {
    "id": "director-newlyn-art-gallery-the-exchange-a78f43",
    "title": "Director – Newlyn Art Gallery & The Exchange",
    "org": "newlynartgallery.co.uk",
@@ -449,6 +515,72 @@
     "meedium sobib"
    ],
    "added": "2026-12-15"
+  },
+  {
+   "id": "eu-com-e-call-participatory-art-projects-germany-france-ital-fd6645",
+   "title": "EU-COM-E: Call for Participatory Art Projects (Germany, France, Italy)",
+   "org": "EU-COM-E",
+   "source": "On the Move",
+   "type": "Toetus",
+   "region": "Euroopa",
+   "deadline": "2027-01-20",
+   "summary": "Launched within the European project EU-COM-E – European Circular Online Museum – Engaging in Communities, Open Arts invites artists, designers, craftspeople, creative practitioners, art educators and collectives to propose ideas for participatory art projects.",
+   "amount": "Coverage of eligible travel, meals and accommodation expenses (1,000–2,000 EUR).",
+   "url": "https://circularmuseum.eu",
+   "infoUrl": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": false,
+   "score": 8,
+   "reasons": [
+    "osalustasu puudub",
+    "tootmiseelarve",
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "bia-issue-04-for-the-record-23e32f",
+   "title": "BIA Issue 04: For The Record",
+   "org": "biacreatives.com",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Maailm",
+   "deadline": "2027-01-29",
+   "summary": "The open call exploring the space between documentation and interpretation in image-based practices. Guest-curated by Robin Kane, it seeks works examining how framing, staging, sequence, or omission shape memory and visibility across public, private, political, or everyday subjects.",
+   "amount": "",
+   "url": "https://www.biacreatives.com/bia-issue-04/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/bia-issue-04-for-the-record",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 4,
+   "reasons": [
+    "osalustasu puudub",
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "the-homiens-art-prize-12000-awarded-annually-f4d824",
+   "title": "The Homiens Art Prize ($12,000 Awarded Annually)",
+   "org": "homiens.com",
+   "source": "ArtRabbit",
+   "type": "Toetus",
+   "region": "Maailm",
+   "deadline": "2027-01-29",
+   "summary": "The Homiens Art Prize is a premier international opportunity for artists awarding over $12,000 (approx. Whether you are an emerging artist seeking a definitive career launchpad or an established professional, the prize represents a meritocratic and prestigious gateway to significant industry recognition.",
+   "amount": "The Homiens Art Prize ($12,000 Awarded Annually); The Homiens Art Prize is a premier international opportunity for artists awarding over $12,000 (approx.; $12,000 USD…",
+   "url": "https://homiens.com/homiens-art-prize/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/the-homiens-art-prize-12000-awarded-annually",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
   },
   {
    "id": "cultureandhealth-platform-european-call-projects-culture-and-7ccf4d",
@@ -540,6 +672,27 @@
    "added": "2026-11-30"
   },
   {
+   "id": "open-call-below-the-threshold-478088",
+   "title": "Open Call: Below the Threshold",
+   "org": "olwen.ie",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Maailm",
+   "deadline": "2027-01-31",
+   "summary": "Are you one of the artists rejected from the Irish Basic Income for the Arts Scheme? Why not have your artwork featured on the @notonthebia Instagram account?",
+   "amount": "",
+   "url": "https://olwen.ie/open-call-below-the-threshold/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/january/open-call-below-the-threshold",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 3,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
+  },
+  {
    "id": "new-year-new-skill-make-2027-creative-70804c",
    "title": "New Year, New Skill: Make 2027 Creative",
    "org": "westdean.ac.uk",
@@ -559,6 +712,30 @@
     "meedium sobib"
    ],
    "added": "2026-12-15"
+  },
+  {
+   "id": "60th-international-meeting-of-naieve-artists-trebnj-336661",
+   "title": "60th International Meeting of Naïve Artists Trebnje 2027",
+   "org": "galerijatrebnje.si",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-02-07",
+   "summary": "The Gallery of Naïve Artists Trebnje invites self-taught visual artists to apply for the 60th International Meeting of Naïve Artists Trebnje, taking place from 8 to 12 June 2027 in Trebnje, Slovenia. Celebrating 60 years of tradition, the Meeting brings together artists from around the world for five days of artistic creation, international exchange and networking.",
+   "amount": "The Expert Jury Award consists of a prize of €2,000 (gross) and the opportunity to hold a solo exhibition at the Gallery.; The selected artist will receive a prize of…",
+   "url": "https://galerijatrebnje.si/en/open-call-60th-international-meeting/",
+   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2027/february/60th-international-meeting-of-naieve-artists-trebnj",
+   "infoLabel": "Kuulutus: ArtRabbit",
+   "needsPartner": false,
+   "check": true,
+   "score": 10,
+   "reasons": [
+    "kunstnikutasu",
+    "sõit",
+    "majutus",
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
   },
   {
    "id": "202627-spector-craft-prize-for-emerging-artists-009ead",
@@ -582,6 +759,25 @@
     "alustavatele kunstnikele"
    ],
    "added": "2026-11-09"
+  },
+  {
+   "id": "in-touch-reconnecting-with-the-physical-open-call-for-women--7baef1",
+   "title": "IN TOUCH: Reconnecting with the Physical – Open Call for Women Artists",
+   "org": "artrabbit.com",
+   "source": "ArtRabbit",
+   "type": "Näitus",
+   "region": "Euroopa",
+   "deadline": "2027-02-15",
+   "summary": "Exhibition Opportunity: IN TOUCH: Reconnecting with the Physical – Open Call for Women Artists",
+   "amount": "",
+   "url": "https://www.artrabbit.com/artist-opportunities/2027/february/in-touch-reconnecting-with-the-physical-open-call-for-women-artists",
+   "needsPartner": false,
+   "check": true,
+   "score": 2,
+   "reasons": [
+    "meedium sobib"
+   ],
+   "added": "2026-12-21"
   },
   {
    "id": "apexart-international-2027",
