@@ -5,23 +5,35 @@ items:
     name_en: "Portfolio"
     url: "/portfolio/"
     weight: 1
+  - name: "Teosed müügiks"
+    name_en: "Works for sale"
+    url: "/pages/teosed/"
+    weight: 2
+  - name: "Filmid"
+    name_en: "Films"
+    url: "/pages/filmid/"
+    weight: 3
+  - name: "Uudised"
+    name_en: "News"
+    url: "/pages/uudised/"
+    weight: 4
   - name: "Bio"
     name_en: "Bio"
     url: "/pages/bio/"
-    weight: 2
+    weight: 5
   - name: "CV"
     name_en: "CV"
     url: "/pages/cv/"
-    weight: 3
+    weight: 6
   - name: "Kalendrid 2027"
     name_en: "Calendars 2027"
     url: "/pages/kalendrid/"
-    weight: 4
-  - name: "Press"
+    weight: 7
+  - name: "Meedias"
     name_en: "Press"
     url: "/pages/press-releases/"
-    weight: 5
+    weight: 8
   - name: "Kontakt"
     name_en: "Contact"
     url: "/pages/contact-4/"
-    weight: 6
+    weight: 9

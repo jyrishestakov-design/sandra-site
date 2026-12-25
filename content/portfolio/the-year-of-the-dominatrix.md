@@ -33,6 +33,8 @@ gallery:
     image: /images/human-touch-shokolaadid.jpg
   - type: image
     image: /images/sandrajõgeva.jpg
+kategooriad:
+  - installatsioon
 ---
 
 Domina aasta

@@ -1,9 +1,10 @@
 {{- $s := hugo.Data.settings | default dict -}}
 {{- $siteTitle := $s.site_title | default site.Title -}}
 {{- $desc := $s.description | default site.Params.description -}}
+{{- if and (eq site.Language.Lang "et") $s.description_et }}{{ $desc = $s.description_et }}{{ end -}}
 {{- $pageTitle := cond .IsHome $siteTitle (printf "%s — %s" .Title $siteTitle) -}}
 <!DOCTYPE html>
-<html lang="{{ $s.lang | default "et" }}">
+<html lang="{{ .Language.Lang }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">

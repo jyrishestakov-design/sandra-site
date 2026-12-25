@@ -24,6 +24,9 @@ gallery:
   - type: image
     image: /images/image5.webp
 mat_width_adjust: null
+kategooriad:
+  - video
+  - installatsioon
 ---
 
 Sandra Jõgeva

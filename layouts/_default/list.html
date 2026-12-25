@@ -1,6 +1,7 @@
 {{ define "main" }}
 <section class="list-page">
-  <h1>{{ .Title }}</h1>
+  <h1>{{ if eq .Section "portfolio" }}{{ if eq .Language.Lang "en" }}Portfolio{{ else }}Portfoolio{{ end }}{{ else }}{{ .Title }}{{ end }}</h1>
+  {{ partial "portfolio-filter.html" .Pages }}
   {{ partial "portfolio-grid.html" .Pages }}
 </section>
 {{ end }}

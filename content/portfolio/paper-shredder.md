@@ -11,6 +11,8 @@ gallery:
     image: /images/HIIR_02-IMG_93261.jpg
   - type: image
     image: /images/HIIR_03-IMG_93101.jpg
+kategooriad:
+  - installatsioon
 ---
 
 **Ökoloogiline paberihunt saladokumentide hävitamiseks**

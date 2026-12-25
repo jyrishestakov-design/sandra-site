@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/serving_01.jpg
+kategooriad:
+  - installatsioon
 ---
 
 **2009**

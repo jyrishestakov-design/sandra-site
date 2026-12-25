@@ -52,6 +52,9 @@ gallery:
   - type: image
     image: /images/veneetsia006.webp
 mat_width_adjust: null
+kategooriad:
+  - video
+  - installatsioon
 ---
 
 „Pied-à-terre“ on kunstnik Sandra Jõgeva installatiivne isikunäitus, mis avati 23. oktoobril 2025 Tallinnas, aadressil Lai tn 36, kunstniku stuudios.

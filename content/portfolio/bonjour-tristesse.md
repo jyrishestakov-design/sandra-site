@@ -46,6 +46,8 @@ gallery:
   - type: image
     image: /images/bonjour-tristesse-18-et.webp
 mat_width_adjust: null
+kategooriad:
+  - foto
 ---
 
 Ma kasutan juba aastakümneid oma emotsioonide reguleerimiseks suures osas asjade ostmist. Peamiselt ostan riideid ja aksessuaare. Siin on esitletud septembri 2026 ostud, koos igaühe ajendiga. Lisaks tunnete, nagu kurbus, lootusetus, mõned spetsiifilised hirmud ja muu taoline, leevendamisele on ka oste, mis on ajendatud tõelistest praktilistest vajadustest. Need on suures vähemuses.

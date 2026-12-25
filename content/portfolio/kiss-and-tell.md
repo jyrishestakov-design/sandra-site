@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/kiss-and-tell.jpg
+kategooriad:
+  - performance
 ---
 
 Stand up -tragöödia kaasaegsest tantsust

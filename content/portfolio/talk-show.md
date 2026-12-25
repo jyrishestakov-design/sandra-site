@@ -7,6 +7,9 @@ draft: false
 gallery:
   - type: image
     image: /images/Talk_show.jpg
+kategooriad:
+  - performance
+  - video
 ---
 
 Talk Show (koos grupiga Cnopt)

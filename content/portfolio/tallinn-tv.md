@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/Tallinn_TV_logo.jpg
+kategooriad:
+  - video
 ---
 
 **„Kultuuritehas“ on Tallinna TV kunstisaade aastatel 2010–2012 (saatejuht ja toimetaja Sandra Jõgeva)**

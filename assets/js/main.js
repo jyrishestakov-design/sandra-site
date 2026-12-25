@@ -1,3 +1,18 @@
+// Portfoolio filter (layouts/partials/portfolio-filter.html). Ilma JS-ita on filter peidus.
+document.addEventListener('DOMContentLoaded', () => {
+  const bar = document.querySelector('.portfolio-filter');
+  if (!bar) return;
+  bar.hidden = false;
+  const works = document.querySelectorAll('.portfolio-item');
+  bar.addEventListener('click', e => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    bar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const f = btn.dataset.filter;
+    works.forEach(w => { w.hidden = Boolean(f) && !w.dataset.kat.split(' ').includes(f); });
+  });
+});
+
 document.addEventListener('DOMContentLoaded', () => {
   const items = Array.from(document.querySelectorAll('.portfolio-images figure:not(.portfolio-video) img'));
   if (!items.length) return;

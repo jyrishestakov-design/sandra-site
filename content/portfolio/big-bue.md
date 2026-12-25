@@ -2,11 +2,43 @@
 weight: 1
 title: Big Blue
 date: 2026-05-05
-slug: ''
+slug: big-blue
+aliases:
+  - /portfolio/big-bue/
 type: portfolio
 draft: false
 cover: /images/näituse-avamine-06.05.2026-034.webp
 gallery:
+  - type: image
+    image: /images/maal-alumiinium-1.webp
+    caption: Alumiinium I, 1998
+    caption_en: Aluminium I, 1998
+    alt: ''
+  - type: image
+    image: /images/maal-alumiinium-2.webp
+    caption: Alumiinium II, 1999
+    caption_en: Aluminium II, 1999
+    alt: ''
+  - type: image
+    image: /images/maal-kuu.webp
+    caption: Inimesed läksid kuu peale ja panid lipukese püsti, 1996
+    caption_en: People went to the moon and put a little flag up there, 1996
+    alt: ''
+  - type: image
+    image: /images/maal-ekspeditsioon.webp
+    caption: Ekspeditsioon, 1996
+    caption_en: Expedition, 1996
+    alt: ''
+  - type: image
+    image: /images/maal-kinni.webp
+    caption: Me paneme kinni, 1997
+    caption_en: We are closing, 1997
+    alt: ''
+  - type: image
+    image: /images/maal-tee-ekstra-2.webp
+    caption: Tee ekstra II, 1999
+    caption_en: Tea extra II, 1999
+    alt: ''
   - type: video
     caption: Big Blue
     caption_en: ''
@@ -207,6 +239,8 @@ gallery:
     caption_en: ''
     alt: ''
 mat_width_adjust: null
+kategooriad:
+  - maal
 ---
 
 SANDRA JÕGEVA „SUUR SININE / BIG BLUE“

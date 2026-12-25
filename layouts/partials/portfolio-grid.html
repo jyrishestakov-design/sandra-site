@@ -5,7 +5,9 @@
 <div class="portfolio-grid">
   {{ range sort . "Date" "desc" }}
   {{- $cover := partial "cover-url.html" . }}
-  <a href="{{ .RelPermalink }}" class="portfolio-item {{ if $cover }}has-image{{ end }}"
+  {{- $kat := .Params.kategooriad }}
+  {{- if not $kat }}{{ range .Translations }}{{ if eq .Language.Lang "et" }}{{ $kat = .Params.kategooriad }}{{ end }}{{ end }}{{ end }}
+  <a href="{{ .RelPermalink }}" data-kat="{{ delimit ($kat | default slice) " " }}" class="portfolio-item {{ if $cover }}has-image{{ end }}"
     {{ if $cover }}style="background-image: url('{{ $cover }}')"{{ end }}>
     <div class="portfolio-thumb">
       <span class="portfolio-title">{{ .Title }}</span>

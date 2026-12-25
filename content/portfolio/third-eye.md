@@ -35,6 +35,8 @@ gallery:
     image: /images/IMG_8906.jpg
   - type: image
     image: /images/IMG_8911.jpg
+kategooriad:
+  - foto
 ---
 
 **Rühmitus Pink Punk, *Kolmas silm,* foto, 2007**

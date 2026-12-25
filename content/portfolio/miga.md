@@ -32,6 +32,9 @@ gallery:
   - type: image
     image: /images/img_8400.webp
 mat_width_adjust: null
+kategooriad:
+  - video
+  - installatsioon
 ---
 
 **Näitusel eksponeeritud video nr 1**

@@ -24,6 +24,8 @@ gallery:
   - type: image
     image: /images/seitse-surmapattu-07.webp
 mat_width_adjust: null
+kategooriad:
+  - installatsioon
 ---
 
 Installatsiooninäitus „Seitse surmapattu“ tegeleb võimupositsioonide ning inimsuhetesse kätketud pingetega kunstimaailmas. Eesti kunstimaailm on siinkohal mudel. Olen viimased aastad kritiseerinud meedias (erinevate väljaannete arvamusartiklites, aga ka sotsiaalmeedias) kunstimaailma rahastamist ning praegu, 30 aastat pärast taasiseseisvumist kinnistunud hierarhiaid ja vaikimisi aktsepteeritud võimuvahekordi kunstis.

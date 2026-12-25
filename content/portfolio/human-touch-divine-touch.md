@@ -11,6 +11,9 @@ gallery:
     image: /images/human-touch-avamisaktsioon.jpg
   - type: image
     image: /images/human-touch-shokolaadid1.jpg
+kategooriad:
+  - performance
+  - installatsioon
 ---
 
 **Isikunäitus galeriis Grace Exhibition Space New Yorgis**

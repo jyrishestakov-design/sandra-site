@@ -15,6 +15,8 @@ gallery:
     image: /images/ranks-5.jpg
   - type: image
     image: /images/ranks-1.jpg
+kategooriad:
+  - installatsioon
 ---
 
 **Seisused**

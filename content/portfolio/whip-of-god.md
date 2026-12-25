@@ -9,6 +9,8 @@ gallery:
     image: /images/whip-of-god-2.jpg
   - type: image
     image: /images/whip-of-god-1.jpg
+kategooriad:
+  - performance
 ---
 
 Jumala roosk

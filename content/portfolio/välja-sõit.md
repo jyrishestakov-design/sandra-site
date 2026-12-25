@@ -48,6 +48,8 @@ gallery:
     caption: Voronja
 mat_width_adjust: null
 youtube_sync: true
+kategooriad:
+  - video
 ---
 
 **Eesti keeles**

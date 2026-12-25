@@ -1,0 +1,19 @@
+{{- /* Uudiste loend data/uudised.yaml põhjal. Sisend: dict "limit" (0 = kõik). */ -}}
+{{- $en := eq site.Language.Lang "en" }}
+{{- $items := sort ((hugo.Data.uudised | default dict).items | default slice) "date" "desc" }}
+{{- with .limit }}{{ $items = first . $items }}{{ end }}
+<div class="news">
+  {{- range $items }}
+  {{- $title := .title }}{{ if and $en .title_en }}{{ $title = .title_en }}{{ end }}
+  {{- $text := .text }}{{ if and $en .text_en }}{{ $text = .text_en }}{{ end }}
+  {{- $link := .link | default "" }}{{ if hasPrefix $link "/" }}{{ $link = $link | relLangURL }}{{ end }}
+  <div class="news-item">
+    {{- with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+    <div>
+      <p class="news-date">{{ (time.AsTime .date).Format "2.01.2006" }}{{ with .date_end }}–{{ (time.AsTime .).Format "2.01.2006" }}{{ end }}</p>
+      <h2>{{ if $link }}<a href="{{ $link }}"{{ if hasPrefix $link "http" }} target="_blank" rel="noopener"{{ end }}>{{ $title }}</a>{{ else }}{{ $title }}{{ end }}</h2>
+      {{- with $text }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </div>
+  {{- end }}
+</div>

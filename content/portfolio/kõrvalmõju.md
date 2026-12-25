@@ -42,6 +42,8 @@ gallery:
   - type: image
     image: /images/sandra_lisaleht28sept_scr.webp
 mat_width_adjust: null
+kategooriad:
+  - foto
 ---
 
 Projekti „Pied-à-terre“ ette valmistades ja läbi viies erinevates keskkondades on

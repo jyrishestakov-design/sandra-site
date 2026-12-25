@@ -17,6 +17,8 @@ gallery:
     image: /images/Fair_Deal_Chicago1.jpg
   - type: image
     image: /images/Fair_Deal_Nychorisontal1.jpg
+kategooriad:
+  - performance
 ---
 
 Pink Punk (Sandra Jõgeva, Kristin Kalamees, Margus Tamm)

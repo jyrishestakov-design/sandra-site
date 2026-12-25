@@ -1,0 +1,55 @@
+items:
+  - title: Alumiinium I
+    title_en: Aluminium I
+    year: '1998'
+    technique: Segatehnika masoniidil
+    technique_en: Mixed media on masonite
+    size: 118 × 121 cm
+    price: 6000
+    sold: false
+    image: /images/maal-alumiinium-1.webp
+  - title: Alumiinium II
+    title_en: Aluminium II
+    year: '1999'
+    technique: Segatehnika masoniidil
+    technique_en: Mixed media on masonite
+    size: 118 × 121 cm
+    price: 6000
+    sold: false
+    image: /images/maal-alumiinium-2.webp
+  - title: Inimesed läksid kuu peale ja panid lipukese püsti
+    title_en: People went to the moon and put a little flag up there
+    year: '1996'
+    technique: Õli lõuendil
+    technique_en: Oil on canvas
+    size: 90 × 90 cm
+    price: 4000
+    sold: false
+    image: /images/maal-kuu.webp
+  - title: Ekspeditsioon
+    title_en: Expedition
+    year: '1996'
+    technique: Õli lõuendil
+    technique_en: Oil on canvas
+    size: 90 × 90 cm
+    price: 4000
+    sold: false
+    image: /images/maal-ekspeditsioon.webp
+  - title: Me paneme kinni
+    title_en: We are closing
+    year: '1997'
+    technique: Õli lõuendil
+    technique_en: Oil on canvas
+    size: 90 × 90 cm
+    price: 4000
+    sold: false
+    image: /images/maal-kinni.webp
+  - title: Tee ekstra II
+    title_en: Tea extra II
+    year: '1999'
+    technique: Segatehnika masoniidil
+    technique_en: Mixed media on masonite
+    size: 110 × 212 cm
+    price: 9000
+    sold: false
+    image: /images/maal-tee-ekstra-2.webp

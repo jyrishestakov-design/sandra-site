@@ -1,0 +1,10 @@
+{{- /* Portfoolio filter. Valikud = tööde väli "kategooriad" (admin: Kategooriad). */ -}}
+{{- $en := eq site.Language.Lang "en" }}
+<div class="portfolio-filter" role="group" aria-label="{{ cond $en "Filter works" "Filtreeri töid" }}" hidden>
+  <button type="button" data-filter="" aria-pressed="true">{{ cond $en "All" "Kõik" }}</button>
+  <button type="button" data-filter="maal" aria-pressed="false">{{ cond $en "Painting" "Maal" }}</button>
+  <button type="button" data-filter="performance" aria-pressed="false">{{ cond $en "Performance and stand-up" "Performance ja stand-up" }}</button>
+  <button type="button" data-filter="video" aria-pressed="false">{{ cond $en "Video" "Video" }}</button>
+  <button type="button" data-filter="installatsioon" aria-pressed="false">{{ cond $en "Installation and sculpture" "Installatsioon ja skulptuur" }}</button>
+  <button type="button" data-filter="foto" aria-pressed="false">{{ cond $en "Photography" "Foto" }}</button>
+</div>
