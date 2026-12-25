@@ -2,6 +2,9 @@
 weight: 1
 title: Big Blue
 date: 2026-05-05
+slug: big-blue
+aliases:
+  - /portfolio/big-bue/
 ---
 
 SANDRA JÕGEVA “BIG BLUE”

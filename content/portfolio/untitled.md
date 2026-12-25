@@ -61,6 +61,8 @@ gallery:
     image: /images/triin-tasuja2_216x516.jpg
   - type: image
     image: /images/triintasuja1_216x156.jpg
+kategooriad:
+  - foto
 ---
 
 **Pealkirjata**

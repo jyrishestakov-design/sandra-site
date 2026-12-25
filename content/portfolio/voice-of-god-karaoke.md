@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/karaoke.jpg
+kategooriad:
+  - video
 ---
 
 Jumala hääl

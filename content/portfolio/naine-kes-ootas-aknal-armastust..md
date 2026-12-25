@@ -10,6 +10,9 @@ gallery:
   - type: image
     image: /images/IMG_1248.jpg
 mat_width_adjust: null
+kategooriad:
+  - foto
+  - installatsioon
 ---
 
 NAINE, KES OOTAS AKNAL ARMASTUST

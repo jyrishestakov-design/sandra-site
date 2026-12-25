@@ -11,6 +11,8 @@ gallery:
     image: /images/GlobalContainer8-040.jpg
   - type: image
     image: /images/GlobalContainer8-118.jpg
+kategooriad:
+  - performance
 ---
 
 **Performance Kultuuritehase Festivalil, Global Containeril**

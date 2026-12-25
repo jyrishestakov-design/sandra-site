@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/The-News.jpg
+kategooriad:
+  - video
 ---
 
 2007

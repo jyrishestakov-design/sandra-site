@@ -41,6 +41,9 @@ gallery:
     image: /images/IMG_8019.jpg
   - type: image
     image: /images/IMG_8008.jpg
+kategooriad:
+  - performance
+  - installatsioon
 ---
 
 *2010*

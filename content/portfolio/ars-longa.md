@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/Ars_longa.jpg
+kategooriad:
+  - video
 ---
 
 Video

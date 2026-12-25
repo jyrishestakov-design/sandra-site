@@ -22,6 +22,8 @@ gallery:
     image: /images/feministlik-identiteedikriis-i-2010-vestlus.jpg
     caption: "„Feministlik identiteedikriis I“, vestlus kunstnikuga: Sandra Jõgeva ja Rebeka Põldsam, Draakoni galerii, 2010"
     caption_en: "Feminist Identity Crisis I, artist talk: Sandra Jõgeva and Rebeka Põldsam, Draakon Gallery, 2010"
+kategooriad:
+  - installatsioon
 ---
 
 TRADITSIOONILISED VÄÄRTUSED

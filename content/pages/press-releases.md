@@ -1,6 +1,6 @@
 ---
 weight: null
-title: PRESS
+title: Meedias
 date: 2012-06-06
 slug: press-releases
 type: page

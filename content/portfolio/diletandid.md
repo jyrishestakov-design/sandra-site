@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/Diletandid.jpg
+kategooriad:
+  - performance
 ---
 
 *Stand up* -tragöödia rahast ning Tallinna TV töötaja olemisest.

@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/GlobalContainer8067.jpg
+kategooriad:
+  - installatsioon
 ---
 
 ***Millest on tehtud väikesed tüdrukud / Volume I – Meghan***, **skulptuur želatiinist, 2009**

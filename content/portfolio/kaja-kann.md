@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/sandra_pilt_web3.jpg
+kategooriad:
+  - performance
 ---
 
 „Kaja Kann“

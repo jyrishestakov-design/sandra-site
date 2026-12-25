@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{- $s := hugo.Data.settings | default dict }}
 {{- $h := hugo.Data.home | default dict }}
+{{- $tag := $s.tagline }}{{ if and (eq site.Language.Lang "en") $s.tagline_en }}{{ $tag = $s.tagline_en }}{{ end }}
 {{- $vids := slice }}
 {{- range $h.hero_videos | default slice }}{{ if and .video (not .hidden) }}{{ $vids = $vids | append . }}{{ end }}{{ end }}
 <section class="home">
@@ -30,7 +31,7 @@
     </div>
     <div class="hero-text">
       <h1>{{ $s.site_title | default site.Title }}</h1>
-      {{- with $s.tagline | default "Artist · Writer · Curator" }}
+      {{- with $tag | default "Artist · Writer · Curator" }}
       <p class="tagline">{{ . }}</p>
       {{- end }}
       <div class="hero-actions">
@@ -45,11 +46,15 @@
   {{- else }}
   <div class="home-intro">
     <h1>{{ $s.site_title | default site.Title }}</h1>
-    {{- with $s.tagline | default "Artist · Writer · Curator" }}
+    {{- with $tag | default "Artist · Writer · Curator" }}
     <p class="tagline">{{ . }}</p>
     {{- end }}
   </div>
   {{- end }}
+  <section class="home-news">
+    {{ partial "news-items.html" (dict "limit" 3) }}
+    <a class="home-news-more" href="{{ "/pages/uudised/" | relLangURL }}">{{ if eq site.Language.Lang "en" }}All news and exhibitions{{ else }}Kõik uudised ja näitused{{ end }} →</a>
+  </section>
   {{ partial "portfolio-grid.html" (where .Site.RegularPages "Type" "portfolio") }}
 </section>
 {{ end }}

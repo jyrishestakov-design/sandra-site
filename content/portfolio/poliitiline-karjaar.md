@@ -9,6 +9,8 @@ gallery:
     image: /images/sandra11.jpg
   - type: image
     image: /images/sandra1.jpg
+kategooriad:
+  - performance
 ---
 
 Stand up -etendus minu kokkupuutest Eesti Sotsiaaldemokraatliku Erakonnaga ja seni ainsast võimalusest kandideerida kohalikel valimistel.

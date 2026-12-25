@@ -17,6 +17,8 @@ gallery:
     image: /images/jaanuar08-183.jpg
   - type: image
     image: /images/roster2.jpg
+kategooriad:
+  - installatsioon
 ---
 
 Installatsioon koosneb kahest röstrist, mis neisse asetatud saiaviiludele pilte „trükivad“ – ikooniliste, kõigi poolt koheselt äratuntavate isikute portreesid – Jeesus, Lenin, Che Guevara, Charles Manson. Märtrid, pühakud, sektiliidrid, sümbolid ja ikoonid.

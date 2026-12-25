@@ -6,6 +6,8 @@ type: portfolio
 draft: false
 cover: /images/kuum-kunstiliin-cover.webp
 video_file: /videos/pink-punk-kuum-kunstiliin.mp4
+kategooriad:
+  - video
 ---
 
 Pink Punk (Sandra Jõgeva, Kristin Kalamees, Margus Tamm)

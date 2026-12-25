@@ -21,6 +21,8 @@ gallery:
     image: /images/perf52.jpg
   - type: image
     image: /images/perf0112.jpg
+kategooriad:
+  - performance
 ---
 
 Pink Punki performance (Sandra Jogeva, Kristin Kalamees, Margus Tamm)

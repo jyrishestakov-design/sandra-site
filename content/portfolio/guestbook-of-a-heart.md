@@ -9,6 +9,8 @@ gallery:
     image: /images/guestbooksuur_1.jpg
   - type: image
     image: /images/guestbook_suur_2.jpg
+kategooriad:
+  - performance
 ---
 
 **Südame külalisraamat**

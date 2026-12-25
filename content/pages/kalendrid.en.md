@@ -52,8 +52,6 @@ Video stills: Jüri-Illimar Reinberg-Šestakov.
 **Bonjour Tristesse 2027**
 Photos from the series “Bonjour Tristesse / Hello Sadness”. Photos: Herkki-Erich Merila. Available in Estonian and English.
 
-A perfect Christmas gift.
-
 Each calendar (“Bonjour Tristesse” and “Pied-à-terre”, in both Estonian and English) is limited to only 12 copies. Every copy is hand-numbered and signed by Sandra Jõgeva.
 
 **Price and orders:** [sandrajogeva@gmail.com](mailto:sandrajogeva@gmail.com?subject=Calendar%202027)

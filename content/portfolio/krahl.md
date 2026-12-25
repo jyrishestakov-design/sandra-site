@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/Krahl.jpg
+kategooriad:
+  - performance
 ---
 
 Keskeakriis

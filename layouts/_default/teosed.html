@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{- $en := eq .Language.Lang "en" }}
+{{- $email := (hugo.Data.settings | default dict).email | default "sandrajogeva@gmail.com" }}
+<article class="list-page works-page">
+  <h1>{{ .Title }}</h1>
+  <div class="page-content">{{ .Content }}</div>
+  <div class="works">
+    {{- range (hugo.Data.teosed | default dict).items }}
+    {{- $title := .title }}{{ if and $en .title_en }}{{ $title = .title_en }}{{ end }}
+    {{- $tech := .technique }}{{ if and $en .technique_en }}{{ $tech = .technique_en }}{{ end }}
+    {{- $subject := printf "%s: %s" (cond $en "Artwork" "Teos") $title }}
+    <div class="work{{ if .sold }} is-sold{{ end }}">
+      <div class="portfolio-images work-image"><figure><img src="{{ .image }}" alt="{{ $title }}" loading="lazy"></figure></div>
+      <h2>{{ $title }}</h2>
+      <p>{{ with .year }}{{ . }}<br>{{ end }}{{ with $tech }}{{ . }}<br>{{ end }}{{ .size }}</p>
+      {{- if .sold }}
+      <p class="work-price">{{ cond $en "Sold" "Müüdud" }}</p>
+      {{- else }}
+      <p class="work-price">{{ with .price }}{{ if $en }}€{{ lang.FormatNumberCustom 0 . "- . ," }}{{ else }}{{ lang.FormatNumberCustom 0 . "- , " }} €{{ end }}{{ else }}{{ cond $en "Price on request" "Hind küsimisel" }}{{ end }}</p>
+      <a class="work-ask" href="{{ printf "mailto:%s?subject=%s" $email (replace (urlquery $subject) "+" "%20") | safeURL }}">{{ cond $en "Ask about this work" "Küsi teose kohta" }}</a>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+</article>
+{{ end }}

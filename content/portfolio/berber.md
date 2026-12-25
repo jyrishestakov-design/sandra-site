@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/Berber.jpg
+kategooriad:
+  - video
 ---
 
 International

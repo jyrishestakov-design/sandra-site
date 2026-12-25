@@ -43,6 +43,8 @@ gallery:
     image: /images/IMG_4964.jpg
   - type: image
     image: /images/IMG_5420.jpg
+kategooriad:
+  - performance
 ---
 
 Kadalipp

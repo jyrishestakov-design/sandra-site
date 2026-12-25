@@ -52,8 +52,6 @@ Videostillid: Jüri-Illimar Reinberg-Šestakov.
 **Bonjour Tristesse 2027**
 Fotod sarjast „Bonjour Tristesse / Kurbus kummaline tunne“. Fotod: Herkki-Erich Merila. Saadaval eesti ja inglise keeles.
 
-Sobib jõulukingiks.
-
 Iga kalendrit („Bonjour Tristesse“, „Pied-à-terre“ nii eesti kui inglise keeles) on olemas ainult 12 eksemplari. Kõik neist on käsitsi nummerdatud ja varustatud Sandra Jõgeva signatuuriga.
 
 **Hind ja tellimine:** [sandrajogeva@gmail.com](mailto:sandrajogeva@gmail.com?subject=Kalender%202027)

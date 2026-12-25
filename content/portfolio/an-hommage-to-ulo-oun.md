@@ -7,6 +7,8 @@ draft: false
 gallery:
   - type: image
     image: /images/SandraLaudKana-046.jpg
+kategooriad:
+  - installatsioon
 ---
 
 Karamell, kanakondid

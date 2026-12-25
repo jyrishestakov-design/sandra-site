@@ -33,6 +33,8 @@ gallery:
     image: /images/IGP5259.jpg
   - type: image
     image: /images/IGP5258.jpg
+kategooriad:
+  - performance
 ---
 
 *Stand up* -etendus *stand up* -komöödia ja -tragöödia erinevustest.

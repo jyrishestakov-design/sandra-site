@@ -107,6 +107,8 @@ collections:
         fields:
           - { label: "Saidi nimi", name: site_title, widget: string, hint: "Päises ja brauseri tiitlis" }
           - { label: "Tagline (esilehel nime all)", name: tagline, widget: string, required: false }
+          - { label: "Tagline inglise keeles", name: tagline_en, widget: string, required: false }
+          - { label: "Kirjeldus eesti keeles (SEO)", name: description_et, widget: text, required: false }
           - { label: "Kirjeldus (SEO / jagamisel)", name: description, widget: text, required: false }
           - { label: "Jaluse tekst", name: footer_text, widget: string, hint: "{year} asendatakse jooksva aastaga" }
           - { label: "E-post", name: email, widget: string, required: false }
@@ -139,6 +141,58 @@ collections:
               - { label: "Aadress (URL)", name: url, widget: string, hint: "nt /pages/bio/ või https://..." }
               - { label: "Järjekord", name: weight, widget: number, value_type: int, hint: "Väiksem number = eespool" }
 
+  # ------- TEOSED MÜÜGIKS -------
+  - name: teosed
+    label: "Teosed müügiks"
+    preview_path: "/pages/teosed/"
+    description: "Müügis olevad teosed. Salvestamisel ehitatakse sait uuesti (paar minutit)."
+    files:
+      - name: teosed
+        label: "Teosed müügiks"
+        file: "data/teosed.yaml"
+        fields:
+          - label: "Teosed"
+            label_singular: "Teos"
+            name: items
+            widget: list
+            summary: "{{fields.title}} ({{fields.year}})"
+            hint: "Lohistades saab järjekorda muuta."
+            fields:
+              - { label: "Pilt", name: image, widget: image }
+              - { label: "Pealkiri", name: title, widget: string }
+              - { label: "Hind eurodes", name: price, widget: number, value_type: int, required: false, hint: "Ainult number. Tühjaks jättes näidatakse „Hind küsimisel“." }
+              - { label: "Müüdud", name: sold, widget: boolean, required: false, default: false }
+              - { label: "Mõõdud", name: size, widget: string, required: false, hint: "nt 90 × 90 cm" }
+              - { label: "Aasta", name: year, widget: string, required: false }
+              - { label: "Tehnika", name: technique, widget: string, required: false, hint: "nt Õli lõuendil" }
+              - { label: "Pealkiri inglise keeles", name: title_en, widget: string, required: false }
+              - { label: "Tehnika inglise keeles", name: technique_en, widget: string, required: false }
+
+  # ------- UUDISED -------
+  - name: uudised
+    label: "Uudised ja näitused"
+    preview_path: "/pages/uudised/"
+    description: "Kolm uusimat on ka avalehel. Järjestus tuleb kuupäevast."
+    files:
+      - name: uudised
+        label: "Uudised ja näitused"
+        file: "data/uudised.yaml"
+        fields:
+          - label: "Uudised"
+            label_singular: "Uudis"
+            name: items
+            widget: list
+            summary: "{{fields.date}} {{fields.title}}"
+            fields:
+              - { label: "Kuupäev (näitusel algus)", name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
+              - { label: "Näituse lõpp", name: date_end, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, required: false }
+              - { label: "Pealkiri", name: title, widget: string }
+              - { label: "Lühike tekst", name: text, widget: text, required: false }
+              - { label: "Link", name: link, widget: string, required: false }
+              - { label: "Pilt", name: image, widget: image, required: false }
+              - { label: "Pealkiri inglise keeles", name: title_en, widget: string, required: false }
+              - { label: "Tekst inglise keeles", name: text_en, widget: text, required: false }
+
   # ------- PORTFOLIO -------
   - name: portfolio
     label: "Portfoolio tööd"
@@ -160,6 +214,17 @@ collections:
       - { label: "Slug (URL)", name: slug, widget: string, required: false, hint: "Muutmisel muutub veebiaadress" }
       - { label: "Tüüp", name: type, widget: hidden, default: portfolio }
       - { label: "Mustand (peidetud)", name: draft, widget: boolean, default: false }
+      - label: "Kategooriad (portfoolio filter)"
+        name: kategooriad
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - { label: "Maal", value: maal }
+          - { label: "Performance ja stand-up", value: performance }
+          - { label: "Video", value: video }
+          - { label: "Installatsioon ja skulptuur", value: installatsioon }
+          - { label: "Foto", value: foto }
       - { label: "Kaanepilt", name: cover, widget: image, required: false, hint: "Ruudustikus näidatav pilt. Tühjaks jättes kasutatakse esimest pilti." }
       - label: "Galerii (pildid ja videod)"
         name: gallery
@@ -205,6 +270,7 @@ collections:
       - { label: "Slug (URL)", name: slug, widget: string, required: false }
       - { label: "Järjekord", name: weight, widget: number, value_type: int, required: false, hint: "Nimekirjavaates nupp „Reorder“. NB! Päise menüü järjekorda muudetakse jaotises „Menüü“." }
       - { label: "Tüüp", name: type, widget: hidden, default: page }
+      - { label: "Kujundusmall", name: layout, widget: hidden, required: false }
       - { label: "Mustand (peidetud)", name: draft, widget: boolean, default: false }
       - label: "Teksti stiil"
         name: text_style
