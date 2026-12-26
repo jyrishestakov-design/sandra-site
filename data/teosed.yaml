@@ -8,6 +8,16 @@ items:
     price: 6000
     sold: false
     image: /images/maal-alumiinium-1.webp
+    location: |-
+      Väljas näitusel „Viljad“ (kuraator Eneli Luiga)
+      ArtDepoo, Jahu 14, Tallinn, kuni 9. jaanuarini
+      K 12–18, N 12–17, R 12–18, L 12–16
+      Pühade järel avatud 6.–9. jaanuaril
+    location_en: |-
+      On view in the exhibition “Viljad” (curator Eneli Luiga)
+      ArtDepoo, Jahu 14, Tallinn, until 9 January
+      Wed 12–18, Thu 12–17, Fri 12–18, Sat 12–16
+      After the holidays open 6–9 January
   - title: Alumiinium II
     title_en: Aluminium II
     year: '1999'
@@ -26,15 +36,14 @@ items:
     price: 4000
     sold: false
     image: /images/maal-kuu.webp
-  - title: Ekspeditsioon
-    title_en: Expedition
-    year: '1996'
-    technique: Õli lõuendil
-    technique_en: Oil on canvas
-    size: 90 × 90 cm
-    price: 4000
-    sold: false
-    image: /images/maal-ekspeditsioon.webp
+    location: |-
+      Müügil galeriis Artrovert
+      Ristiku 10, Tallinn, [artrovert.ee](https://artrovert.ee)
+      T–L 12–18, pühade ajal suletud kuni 5. jaanuarini
+    location_en: |-
+      For sale at Artrovert gallery
+      Ristiku 10, Tallinn, [artrovert.ee](https://artrovert.ee)
+      Tue–Sat 12–18, closed for the holidays until 5 January
   - title: Me paneme kinni
     title_en: We are closing
     year: '1997'
@@ -44,6 +53,14 @@ items:
     price: 4000
     sold: false
     image: /images/maal-kinni.webp
+    location: |-
+      Müügil galeriis Artrovert
+      Ristiku 10, Tallinn, [artrovert.ee](https://artrovert.ee)
+      T–L 12–18, pühade ajal suletud kuni 5. jaanuarini
+    location_en: |-
+      For sale at Artrovert gallery
+      Ristiku 10, Tallinn, [artrovert.ee](https://artrovert.ee)
+      Tue–Sat 12–18, closed for the holidays until 5 January
   - title: Tee ekstra II
     title_en: Tea extra II
     year: '1999'

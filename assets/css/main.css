@@ -227,3 +227,5 @@ footer { background: var(--footer-bg, #f5f4f0); padding: 2rem 3rem; border-top: 
   .home-news .news { grid-template-columns: 1fr; gap: 1.5rem; }
   .news-page .news-item img { width: 96px; height: 80px; }
 }
+.work .work-location { white-space: pre-line; margin-top: .75rem; }
+.work-location a { color: inherit; text-underline-offset: 3px; }

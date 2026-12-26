@@ -166,7 +166,9 @@ collections:
               - { label: "Aasta", name: year, widget: string, required: false }
               - { label: "Tehnika", name: technique, widget: string, required: false, hint: "nt Õli lõuendil" }
               - { label: "Pealkiri inglise keeles", name: title_en, widget: string, required: false }
+              - { label: "Kus näha või osta", name: location, widget: text, required: false, hint: "Galerii, aadress, lahtiolekuajad. Iga asi eraldi reale." }
               - { label: "Tehnika inglise keeles", name: technique_en, widget: string, required: false }
+              - { label: "Kus näha või osta inglise keeles", name: location_en, widget: text, required: false }
 
   # ------- UUDISED -------
   - name: uudised

@@ -13,6 +13,9 @@
       <div class="portfolio-images work-image"><figure><img src="{{ .image }}" alt="{{ $title }}" loading="lazy"></figure></div>
       <h2>{{ $title }}</h2>
       <p>{{ with .year }}{{ . }}<br>{{ end }}{{ with $tech }}{{ . }}<br>{{ end }}{{ .size }}</p>
+      {{- $loc := .location }}{{ if and $en .location_en }}{{ $loc = .location_en }}{{ end }}
+      {{- if not .sold }}{{ with $loc }}
+      <p class="work-location">{{ . | markdownify }}</p>{{ end }}{{ end }}
       {{- if .sold }}
       <p class="work-price">{{ cond $en "Sold" "Müüdud" }}</p>
       {{- else }}
