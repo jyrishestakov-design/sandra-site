@@ -1,120 +1,8 @@
 {
- "updated": "2026-12-21",
- "candidates": 170,
- "count": 41,
+ "updated": "2026-12-28",
+ "candidates": 159,
+ "count": 32,
  "items": [
-  {
-   "id": "pennsylvania-academy-of-the-fine-arts-pafa-chief-curator-198480",
-   "title": "Job: Pennsylvania Academy of the Fine Arts (PAFA): Chief Curator",
-   "org": "judithpineiroconsulting.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-12-28",
-   "summary": "The Pennsylvania Academy of the Fine Arts seeks an experienced Chief Curator to lead its curatorial team and shape its artistic programme across historical, modern and contemporary American art. The role combines curatorial leadership, collection stewardship, exhibition development, staff management and fundraising.",
-   "amount": "",
-   "url": "https://www.judithpineiroconsulting.com/pafa-chief-curator",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/pennsylvania-academy-of-the-fine-arts-pafa-chief-curator",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "id": "the-signature-art-prize-444054",
-   "title": "Prizes and Awards: The Signature Art Prize",
-   "org": "tally.so",
-   "source": "ArtRabbit",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-12-29",
-   "summary": "Founded by DegreeArt Directors Isobel Beauchamp and Elinor Olisa, The Signature Art Prize aims to cultivate the remarkable talent in emerging artists by celebrating, capturing and developing each individual's distinctive artistic identity and recognisable ‘signature style’. Who can apply: The prize is open to all artists currently studying, and those who have graduated from an…",
-   "amount": "",
-   "url": "https://tally.so/r/J9adWR",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/the-signature-art-prize",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-12-21"
-  },
-  {
-   "id": "g-mamidakis-foundation-art-prize-2027-greece-6fb163",
-   "title": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
-   "org": "gnamamidakisfoundation.org",
-   "source": "On the Move",
-   "type": "Toetus",
-   "region": "Euroopa",
-   "deadline": "2026-12-30",
-   "summary": "The G. & A. Mamidakis Foundation Art Prize supports contemporary artists by offering them the opportunity to create a new, site-specific artwork which will remain on permanent display in Agios Nikolaos, Crete, will become part of the Foundation’s art collection, and will join an important cultural heritage as well.",
-   "amount": "The selected proposal will receive an award of 15,000 EUR and the Foundation will cover all production and installation costs.",
-   "url": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
-   "infoUrl": "https://on-the-move.org/news/g-mamidakis-foundation-art-prize-2027-greece",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 8,
-   "reasons": [
-    "kunstnikutasu",
-    "transport",
-    "meedium sobib"
-   ],
-   "added": "2026-12-15"
-  },
-  {
-   "id": "open-call-russel-hill-road-croydon-150494",
-   "title": "Commission: Open Call - Russel Hill Road, Croydon",
-   "org": "artelier.com",
-   "source": "ArtRabbit",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-30",
-   "summary": "A public artwork is to be commissioned for a new residential development at Russell Hill Road, in Purley, Croydon. The public artwork will take the form of metalwork integrated into the railing at the front of the site.",
-   "amount": "What you get: Total Budget: £29,750.",
-   "url": "https://www.artelier.com/russell-hill-open-call",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/open-call--russel-hill-road-croydon",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 7,
-   "reasons": [
-    "kunstnikutasu",
-    "tootmiseelarve",
-    "meedium sobib"
-   ],
-   "added": "2026-12-15"
-  },
-  {
-   "id": "rebuilt-for-flight-artist-residency-2027-533583",
-   "title": "Rebuilt for Flight — Artist Residency 2027",
-   "org": "kinono.gr",
-   "source": "ArtRabbit",
-   "type": "Residentuur",
-   "region": "Euroopa",
-   "deadline": "2026-12-30",
-   "summary": "KOINONO – The Tinos Art Gathering issues an international open call to artists, creators, researchers and artistic or interdisciplinary groups to participate in the international artist residency Rebuilt For Flight. The programme will select Up to 12 projects, to be developed in 12 dovecotes on Tinos during a 20-day October 2027 residency.",
-   "amount": "Kaetud: kunstnikutasu, tootmiseelarve",
-   "url": "https://www.kinono.gr/",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/rebuilt-for-flight-artist-residency-2027",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 11,
-   "reasons": [
-    "kunstnikutasu",
-    "tootmiseelarve",
-    "lühike residentuur (~20 p)",
-    "meedium sobib"
-   ],
-   "added": "2026-12-21"
-  },
   {
    "id": "telliskivi-galeriid-open-call",
    "title": "Telliskivi Loomelinnaku galeriide avatud kutse",
@@ -129,115 +17,6 @@
    "added": "2026-11-02",
    "source": "käsitsi",
    "check": false
-  },
-  {
-   "id": "5th-dancing-routes-komotini-festival-greece-922d6d",
-   "title": "5th Dancing Routes Komotini Festival (Greece)",
-   "org": "dancingrouteskomotini.gr",
-   "source": "On the Move",
-   "type": "Näitus",
-   "region": "Euroopa",
-   "deadline": "2026-12-31",
-   "summary": "Dancing Routes is calling for applications from artists and creative groups working in contemporary dance, performance, and the performing arts to apply for its fifth edition, 16–18 April 2027 in Komotini, Greece.",
-   "amount": "The festival covers travel expenses (flight or intercity bus tickets) up to 150 EUR, as well as transfers to and from Alexandroupolis Airport.; The festival covers…",
-   "url": "https://www.dancingrouteskomotini.gr/open-call/",
-   "infoUrl": "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 9,
-   "reasons": [
-    "kunstnikutasu",
-    "sõit",
-    "majutus",
-    "meedium sobib"
-   ],
-   "added": "2026-12-15"
-  },
-  {
-   "id": "george-town-festival-2027-international-open-call-malaysia-0da791",
-   "title": "George Town Festival: 2027 International Open Call (Malaysia)",
-   "org": "George Town Festival",
-   "source": "On the Move",
-   "type": "Näitus",
-   "region": "Maailm",
-   "deadline": "2026-12-31",
-   "summary": "The George Town Festival (GTF) invites artists, creative practitioners and groups from Malaysia and around the world to share their ideas and propose programmes for GTF 2027, scheduled to take place in Penang, Malaysia from 6 to 15 August 2027.",
-   "amount": "",
-   "url": "https://gtwhi.com.my/george-town-festival/",
-   "infoUrl": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "id": "ren-air-2027-digital-residency-online-ca02a3",
-   "title": "Ren AiR 2027 Digital Residency (Online)",
-   "org": "ren.global",
-   "source": "On the Move",
-   "type": "Residentuur",
-   "region": "Maailm",
-   "deadline": "2026-12-31",
-   "summary": "ren AiR is calling for applications from artists worldwide, regardless of where they are based, for their online residency.",
-   "amount": "Four selected artists will each receive a 5,000 USD grant to develop and realise a creative project of their choice, with complete flexibility over where they are…",
-   "url": "https://www.ren.global/air",
-   "infoUrl": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
-   "infoLabel": "Kuulutus: On the Move",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "kestus teadmata",
-    "meedium sobib"
-   ],
-   "added": "2026-12-15"
-  },
-  {
-   "id": "pollock-krasner-foundation-artist-grants-cb3f55",
-   "title": "Pollock-Krasner Foundation Artist Grants",
-   "org": "pkf.org",
-   "source": "ArtRabbit",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-12-31",
-   "summary": "Apply for unrestricted grants supporting visual artists to develop their practice, including funding for materials, studio costs, exhibitions and living expenses. Professional visual artists working in painting, sculpture or works on paper, with an active exhibition record in galleries or museums.",
-   "amount": "Unrestricted grants of up to $50,000 to support artistic practice, including production, studio rent, exhibitions and professional development.",
-   "url": "https://www.pkf.org/grants/grant-for-artists/",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/pollock-krasner-foundation-artist-grants",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 3,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-04"
-  },
-  {
-   "id": "working-class-creative-grant-5fed71",
-   "title": "Working-Class Creative Grant",
-   "org": "karimboumjimar.com",
-   "source": "ArtRabbit",
-   "type": "Toetus",
-   "region": "Maailm",
-   "deadline": "2026-12-31",
-   "summary": "A €500 grant awarded throughout the year to a different working-class creative anywhere in the world. Who can apply: Anyone, of any nationality, any level of expertise, working in any medium.",
-   "amount": "A €500 grant awarded throughout the year to a different working-class creative anywhere in the world.; What you get: A €500 grant awarded throughout the year to a…",
-   "url": "https://karimboumjimar.com/grant",
-   "infoUrl": "https://www.artrabbit.com/artist-opportunities/2026/december/working-class-creative-grant",
-   "infoLabel": "Kuulutus: ArtRabbit",
-   "needsPartner": false,
-   "check": true,
-   "score": 2,
-   "reasons": [
-    "meedium sobib"
-   ],
-   "added": "2026-11-04"
   },
   {
    "id": "public-art-commission-220-blackfriars-road-687ff8",
@@ -627,6 +406,29 @@
     "alustavatele kunstnikele"
    ],
    "added": "2026-12-15"
+  },
+  {
+   "id": "sac-international-curatorial-residency-programme-2027-spain--05b439",
+   "title": "SAC International Curatorial Residency Programme 2027 (Spain, Remote)",
+   "org": "santandreucontemporani.org",
+   "source": "On the Move",
+   "type": "Residentuur",
+   "region": "Euroopa",
+   "deadline": "2027-01-31",
+   "summary": "SAC International Curatorial Residency Programme 2027 is the residency programme at Barcelona’s Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona, available to international curators.",
+   "amount": "The residency covers the expenses of jurying the prize and for the curatorial proposal (2,000 EUR subject to applicable taxes), the management and production costs of…",
+   "url": "https://santandreucontemporani.org/es/convocatorias-es/open-call-sac-international-curatorial-residency-program-2027/",
+   "infoUrl": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
+   "infoLabel": "Kuulutus: On the Move",
+   "needsPartner": false,
+   "check": true,
+   "score": 4,
+   "reasons": [
+    "tootmiseelarve",
+    "kestus teadmata",
+    "meedium sobib"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "open-call-12th-international-art-prize-druck-german-pressure-11d50f",
